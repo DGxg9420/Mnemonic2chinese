@@ -1,23 +1,9 @@
-# Release: build executables for Windows / macOS / Android / iOS (+Linux desktop) and publish a GitHub Release.
+# Release: ONE artifact per platform, named with project + version + platform + architecture.
+# Filename pattern: mnemonic2chinese-<version>-<platform>-<arch>.<ext>
+# Upload project to GitHub, push tag vX.Y.Z (or dispatch). See app/docs/BUILD_RELEASE.md.
 #
-# Upload this project to GitHub, then either:
-#   - push a tag `vX.Y.Z`, or
-#   - run "Actions -> Release -> Run workflow".
-#
-# Flutter app lives in `app/ui`. Rust security core + FFI in `app` (`mapping-core`, `mapping-ffi`).
-#
-# PREREQUISITES (see app/docs/BUILD_RELEASE.md):
-#   - `app/ui` must be a complete Flutter project. This workflow runs `flutter create` to fill in
-#     missing platform scaffolding WITHOUT clobbering `lib/`, `pubspec.yaml`, `assets/`, and your
-#     security manifest (backed up & restored). Recommended: also commit a `flutter create`-generated
-#     `app/ui` once so CI is reproducible.
-#   - `mapping-ffi` native library is cross-compiled per target and placed where `dart:ffi` finds it
-#     (Android `jniLibs`, Windows next to exe, macOS bundle, iOS staticlib, Linux next to binary).
-#     The minimal FFI binding in `app/ui/lib/ffi/mapping_ffi.dart` must match.
-#   - Signing is OPTIONAL via secrets; without secrets, UNSIGNED artifacts are still produced.
-#   - NO secrets are committed; keystores/certs come from GitHub Secrets. NO app network.
-#
-# NOT VERIFIED on the authoring host (no Flutter SDK / no 4-platform toolchains / no signing keys).
+# Flutter app in app/ui; Rust mapping-core + mapping-ffi in app. NOT verified on authoring host.
+# Signing optional via Secrets; no secrets committed; app has no network.
 
 name: Release
 
@@ -28,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: 'Release tag (default: derived)'
+        description: 'Release tag'
         required: false
         default: ''
 
@@ -44,46 +30,47 @@ env:
   APP_DIR: app/ui
   CRATE_DIR: app
   FFI_PKG: mapping-ffi
-  FFI_LIB: mapping_ffi
+  NAME: mnemonic2chinese
+  ORG: app
 
 jobs:
-  # ---------------- Android (APK + AAB) ----------------
+  version:
+    runs-on: ubuntu-latest
+    outputs:
+      ver: ${{ steps.v.outputs.ver }}
+    steps:
+      - id: v
+        run: echo "ver=${{ inputs.tag || github.ref_name }}" >> "$GITHUB_OUTPUT"
+
+  # ---------------- Android ----------------
   android:
-    name: Android (APK/AAB)
+    needs: version
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Java 17
-        uses: actions/setup-java@v4
-        with:
-          distribution: 'temurin'
-          java-version: '17'
-      - name: Flutter
-        uses: subosito/flutter-action@v2
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: subosito/flutter-action@v2
         with:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           channel: stable
           cache: true
-      - name: Rust stable + Android targets + cargo-ndk
-        uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@stable
         with:
           targets: aarch64-linux-android,armv7-linux-androideabi,x86_64-linux-android,i686-linux-android
       - run: cargo install cargo-ndk --locked
-      - name: Android NDK
+      - name: NDK
         run: echo "ANDROID_NDK_HOME=${ANDROID_NDK_ROOT}" >> "$GITHUB_ENV"
-
-      - name: Preserve security manifest + app sources
+      - name: Preserve
         working-directory: ${{ env.APP_DIR }}
         run: |
           mkdir -p /tmp/preserve
           cp -r lib pubspec.yaml assets /tmp/preserve/ 2>/dev/null || true
           cp android/app/src/main/AndroidManifest.xml /tmp/preserve/AndroidManifest.xml 2>/dev/null || true
           cp android/app/src/main/kotlin/app/mnemonic2chinese/MainActivity.kt /tmp/preserve/MainActivity.kt 2>/dev/null || true
-
-      - name: flutter create (fill missing platform scaffolding, don't clobber)
+      - name: flutter create
         working-directory: ${{ env.APP_DIR }}
-        run: flutter create . --project-name mnemonic2chinese --org app.mnemonic2chinese --platforms=android --no-pub
-
+        run: flutter create . --project-name ${{ env.NAME }} --org ${{ env.ORG }} --platforms=android --no-pub
       - name: Restore security manifest + sources + MainActivity
         working-directory: ${{ env.APP_DIR }}
         run: |
@@ -92,22 +79,21 @@ jobs:
           if [ -f /tmp/preserve/AndroidManifest.xml ]; then cp /tmp/preserve/AndroidManifest.xml android/app/src/main/AndroidManifest.xml; fi
           mkdir -p android/app/src/main/kotlin/app/mnemonic2chinese
           if [ -f /tmp/preserve/MainActivity.kt ]; then cp /tmp/preserve/MainActivity.kt android/app/src/main/kotlin/app/mnemonic2chinese/MainActivity.kt; fi
-          grep -q 'android.permission.INTERNET' android/app/src/main/AndroidManifest.xml && echo '::warning::INTERNET permission present' || true
-
-      - name: Cross-compile mapping-ffi -> jniLibs (all Android ABIs)
-        run: |
-          cargo ndk \
-            -t arm64-v8a -t armeabi-v7a -t x86_64 -t x86 \
-            -o ${{ env.APP_DIR }}/android/app/src/main/jniLibs \
-            build --release -p ${{ env.FFI_PKG }}
+          # sanity: MainActivity package + location match applicationId app.mnemonic2chinese
+          grep -q '^package app.mnemonic2chinese' android/app/src/main/kotlin/app/mnemonic2chinese/MainActivity.kt && echo 'MainActivity package OK'
+          ! grep -q 'android.permission.INTERNET' android/app/src/main/AndroidManifest.xml && echo 'no INTERNET permission' || echo '::warning::INTERNET present'
+      - name: cargo-ndk mapping-ffi (all Android ABIs)
         working-directory: ${{ env.CRATE_DIR }}
-
+        run: |
+          JNILIBS="$GITHUB_WORKSPACE/${{ env.APP_DIR }}/android/app/src/main/jniLibs"
+          mkdir -p "$JNILIBS"
+          cargo ndk -t arm64-v8a -t armeabi-v7a -t x86_64 -t x86 -o "$JNILIBS" build --release -p ${{ env.FFI_PKG }}
+          find "$JNILIBS" -name 'libmapping_ffi.so' -print
+          test "$(find "$JNILIBS" -name 'libmapping_ffi.so' | wc -l)" -ge 1
       - name: flutter pub get
         working-directory: ${{ env.APP_DIR }}
         run: flutter pub get
-
-      # optional Android signing (keystore in secrets; not committed). secrets not usable in `if`.
-      - name: Configure Android signing (optional)
+      - name: Android signing (optional keystore from Secrets; else generated temp keystore for installable APK)
         working-directory: ${{ env.APP_DIR }}
         env:
           ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
@@ -115,52 +101,55 @@ jobs:
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
+          mkdir -p android
+          KS="$RUNNER_TEMP/keystore.jks"
           if [ -n "$ANDROID_KEYSTORE_BASE64" ]; then
-            echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/keystore.jks"
-            {
-              echo "storeFile=$RUNNER_TEMP/keystore.jks"
-              echo "storePassword=$ANDROID_KEYSTORE_PASSWORD"
-              echo "keyAlias=$ANDROID_KEY_ALIAS"
-              echo "keyPassword=$ANDROID_KEY_PASSWORD"
-            } > android/key.properties
+            echo "$ANDROID_KEYSTORE_BASE64" | base64 -d > "$KS"
+            KSP="$ANDROID_KEYSTORE_PASSWORD"; KA="$ANDROID_KEY_ALIAS"; KP="$ANDROID_KEY_PASSWORD"
+          else
+            # no secret: generate a TEMPORARY keystore so the release APK is properly signed & installable.
+            # (signature changes per build; not for Play upgrade path. Provide ANDROID_KEYSTORE_* for real releases.)
+            keytool -genkeypair -v -keystore "$KS" -storepass changeit -keypass changeit \
+              -alias mnemonic -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Mnemonic2Chinese, OU=CI, O=DGxg9420, C=US" >/dev/null 2>&1
+            KSP="changeit"; KA="mnemonic"; KP="changeit"
           fi
-
+          {
+            echo "storeFile=$KS"
+            echo "storePassword=$KSP"
+            echo "keyAlias=$KA"
+            echo "keyPassword=$KP"
+          } > android/key.properties
       - name: flutter build apk --release
         working-directory: ${{ env.APP_DIR }}
         run: flutter build apk --release
-      - name: flutter build appbundle --release
-        working-directory: ${{ env.APP_DIR }}
-        run: flutter build appbundle --release
-
-      - name: Upload Android artifacts
-        uses: actions/upload-artifact@v4
+      - name: Package single Android artifact
+        run: |
+          V="${{ needs.version.outputs.ver }}"
+          OUT="${{ env.NAME }}-${V}-android-universal.apk"
+          cp "${{ env.APP_DIR }}/build/app/outputs/flutter-apk/app-release.apk" "$OUT"
+          ls -l "$OUT"
+          echo "out=$OUT" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
         with:
-          name: android
-          path: |
-            ${{ env.APP_DIR }}/build/app/outputs/flutter-apk/*.apk
-            ${{ env.APP_DIR }}/build/app/outputs/bundle/release/*.aab
-          if-no-files-found: warn
+          name: ${{ env.NAME }}-${{ needs.version.outputs.ver }}-android-universal
+          path: ${{ env.NAME }}-${{ needs.version.outputs.ver }}-android-universal.apk
 
-  # ---------------- Windows (.exe; .msix optional) ----------------
+  # ---------------- Windows ----------------
   windows:
-    name: Windows (exe)
+    needs: version
     runs-on: windows-2022
     steps:
       - uses: actions/checkout@v4
-      - name: Setup MSVC (Visual Studio C++ for CMake)
-        uses: ilammy/msvc-dev-cmd@v1
-        with:
-          arch: x64
-      - name: Flutter
-        uses: subosito/flutter-action@v2
+      - uses: ilammy/msvc-dev-cmd@v1
+        with: { arch: x64 }
+      - uses: subosito/flutter-action@v2
         with:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           channel: stable
-      - name: Rust stable + windows target
-        uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@stable
         with:
           targets: x86_64-pc-windows-msvc
-      - name: Preserve sources
+      - name: Preserve
         working-directory: ${{ env.APP_DIR }}
         shell: pwsh
         run: |
@@ -169,23 +158,17 @@ jobs:
       - name: flutter create
         working-directory: ${{ env.APP_DIR }}
         shell: pwsh
-        run: flutter create . --project-name mnemonic2chinese --platforms=windows --no-pub
-      - name: Restore sources
+        run: flutter create . --project-name ${{ env.NAME }} --org ${{ env.ORG }} --platforms=windows --no-pub
+      - name: Restore
         working-directory: ${{ env.APP_DIR }}
         shell: pwsh
         run: |
           Remove-Item -Recurse -Force lib,pubspec.yaml,assets -ErrorAction SilentlyContinue
           Copy-Item -Recurse -Path "$env:TEMP/preserve/lib","$env:TEMP/preserve/pubspec.yaml","$env:TEMP/preserve/assets" -Destination . -ErrorAction SilentlyContinue
-      - name: Build mapping-ffi.dll
+      - name: Build mapping_ffi.dll
         working-directory: ${{ env.CRATE_DIR }}
         shell: pwsh
         run: cargo build --release -p ${{ env.FFI_PKG }} --target x86_64-pc-windows-msvc
-      - name: Place mapping_ffi.dll next to exe
-        shell: pwsh
-        run: |
-          $out = "${{ env.APP_DIR }}/build/windows/x64/runner/Release"
-          mkdir $out -Force
-          cp "${{ env.CRATE_DIR }}/target/x86_64-pc-windows-msvc/release/mapping_ffi.dll" $out -Force
       - name: flutter pub get
         working-directory: ${{ env.APP_DIR }}
         shell: pwsh
@@ -194,46 +177,44 @@ jobs:
         working-directory: ${{ env.APP_DIR }}
         shell: pwsh
         run: flutter build windows --release
-      - name: Re-place mapping_ffi.dll
+      - name: Embed mapping_ffi.dll
         shell: pwsh
         run: cp "${{ env.CRATE_DIR }}/target/x86_64-pc-windows-msvc/release/mapping_ffi.dll" "${{ env.APP_DIR }}/build/windows/x64/runner/Release/" -Force
-      # optional signing: set WINDOWS_CERTIFICATE_BASE64 + WINDOWS_CERT_PASSWORD secrets + signtool
-      - name: Upload Windows artifacts
-        uses: actions/upload-artifact@v4
+      - name: Package single Windows artifact
+        shell: pwsh
+        run: |
+          $V="${{ needs.version.outputs.ver }}"
+          $OUT="${{ env.NAME }}-${V}-windows-x64.zip"
+          Compress-Archive -Path "${{ env.APP_DIR }}/build/windows/x64/runner/Release/*" -DestinationPath $OUT -Force
+          ls -l $OUT
+      - uses: actions/upload-artifact@v4
         with:
-          name: windows
-          path: ${{ env.APP_DIR }}/build/windows/x64/runner/Release/**
-          if-no-files-found: warn
+          name: ${{ env.NAME }}-${{ needs.version.outputs.ver }}-windows-x64
+          path: ${{ env.NAME }}-${{ needs.version.outputs.ver }}-windows-x64.zip
 
-  # ---------------- macOS (.app; .dmg; notarization optional) ----------------
+  # ---------------- macOS ----------------
   macos:
-    name: macOS (app/dmg)
+    needs: version
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Flutter
-        uses: subosito/flutter-action@v2
+      - uses: subosito/flutter-action@v2
         with:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           channel: stable
-      - name: Rust stable + macOS targets
-        uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@stable
         with:
           targets: aarch64-apple-darwin,x86_64-apple-darwin
-      - name: Preserve sources
+      - name: Preserve
         working-directory: ${{ env.APP_DIR }}
-        run: |
-          mkdir -p /tmp/preserve
-          cp -r lib pubspec.yaml assets /tmp/preserve/ 2>/dev/null || true
+        run: mkdir -p /tmp/preserve && cp -r lib pubspec.yaml assets /tmp/preserve/ 2>/dev/null || true
       - name: flutter create
         working-directory: ${{ env.APP_DIR }}
-        run: flutter create . --project-name mnemonic2chinese --platforms=macos --no-pub
-      - name: Restore sources
+        run: flutter create . --project-name ${{ env.NAME }} --org ${{ env.ORG }} --platforms=macos --no-pub
+      - name: Restore
         working-directory: ${{ env.APP_DIR }}
-        run: |
-          rm -rf lib pubspec.yaml assets
-          cp -r /tmp/preserve/lib /tmp/preserve/pubspec.yaml /tmp/preserve/assets . 2>/dev/null || true
-      - name: Build mapping-ffi (arm64 + x86_64 -> universal dylib)
+        run: rm -rf lib pubspec.yaml assets && cp -r /tmp/preserve/lib /tmp/preserve/pubspec.yaml /tmp/preserve/assets . 2>/dev/null || true
+      - name: Build universal mapping-ffi.dylib
         working-directory: ${{ env.CRATE_DIR }}
         run: |
           cargo build --release -p ${{ env.FFI_PKG }} --target aarch64-apple-darwin
@@ -241,110 +222,93 @@ jobs:
           lipo -create -output libmapping_ffi.dylib \
             target/aarch64-apple-darwin/release/libmapping_ffi.dylib \
             target/x86_64-apple-darwin/release/libmapping_ffi.dylib
-          mkdir -p ../ui/macos/Runner
-          cp libmapping_ffi.dylib ../ui/macos/Runner/libmapping_ffi.dylib
-          cp libmapping_ffi.dylib /tmp/libmapping_ffi.dylib
+          mkdir -p ../ui/macos/Runner && cp libmapping_ffi.dylib ../ui/macos/Runner/libmapping_ffi.dylib && cp libmapping_ffi.dylib /tmp/libmapping_ffi.dylib
       - name: flutter pub get
         working-directory: ${{ env.APP_DIR }}
         run: flutter pub get
       - name: flutter build macos
         working-directory: ${{ env.APP_DIR }}
         run: flutter build macos --release
-      - name: Embed mapping-ffi dylib
+      - name: Embed + ad-hoc sign
         run: |
           APP=$(find ${{ env.APP_DIR }}/build/macos/Build/Products/Release -maxdepth 1 -name '*.app' | head -1)
           cp /tmp/libmapping_ffi.dylib "$APP/Contents/Frameworks/libmapping_ffi.dylib"
-          # re-sign ad-hoc after embedding (optional Developer ID signing via secrets)
           codesign --force --sign - "$APP/Contents/Frameworks/libmapping_ffi.dylib" || true
           codesign --force --sign - "$APP" || true
-      # optional Developer ID signing + notarization via secrets (MACOS_*)
-      - name: Create dmg (optional)
+          echo "$APP" > /tmp/macos_app_path
+      - name: Package single macOS artifact
         run: |
-          APP=$(find ${{ env.APP_DIR }}/build/macos/Build/Products/Release -maxdepth 1 -name '*.app' | head -1)
-          hdiutil create -volname mnemonic2chinese -srcfolder "$APP" -ov -format UDZO mnemonic2chinese.dmg || true
-      - name: Upload macOS artifacts
-        uses: actions/upload-artifact@v4
+          V="${{ needs.version.outputs.ver }}"
+          OUT="${{ env.NAME }}-${V}-macos-universal.dmg"
+          APP=$(cat /tmp/macos_app_path)
+          hdiutil create -volname ${{ env.NAME }} -srcfolder "$APP" -ov -format UDZO "$OUT" || true
+          ls -l "$OUT"
+      - uses: actions/upload-artifact@v4
         with:
-          name: macos
-          path: |
-            ${{ env.APP_DIR }}/build/macos/Build/Products/Release/*.app
-            mnemonic2chinese.dmg
-          if-no-files-found: warn
+          name: ${{ env.NAME }}-${{ needs.version.outputs.ver }}-macos-universal
+          path: ${{ env.NAME }}-${{ needs.version.outputs.ver }}-macos-universal.dmg
 
-  # ---------------- iOS (IPA; signing optional) ----------------
+  # ---------------- iOS ----------------
   ios:
-    name: iOS (IPA)
+    needs: version
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Flutter
-        uses: subosito/flutter-action@v2
+      - uses: subosito/flutter-action@v2
         with:
           flutter-version: ${{ env.FLUTTER_VERSION }}
           channel: stable
-      - name: Rust stable + iOS targets
-        uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@stable
         with:
           targets: aarch64-apple-ios,aarch64-apple-ios-sim,x86_64-apple-ios
-      - name: Preserve sources
-        working-directory: ${{ env.APP_DIR }}
-        run: |
-          mkdir -p /tmp/preserve
-          cp -r lib pubspec.yaml assets /tmp/preserve/ 2>/dev/null || true
-      - name: flutter create
-        working-directory: ${{ env.APP_DIR }}
-        run: flutter create . --project-name mnemonic2chinese --org app.mnemonic2chinese --platforms=ios --no-pub
-      - name: Restore sources
-        working-directory: ${{ env.APP_DIR }}
-        run: |
-          rm -rf lib pubspec.yaml assets
-          cp -r /tmp/preserve/lib /tmp/preserve/pubspec.yaml /tmp/preserve/assets . 2>/dev/null || true
-      - name: Build mapping-ffi staticlib (iOS)
-        working-directory: ${{ env.CRATE_DIR }}
-        run: |
-          cargo build --release -p ${{ env.FFI_PKG }} --target aarch64-apple-ios
-          # staticlib produced at target/aarch64-apple-ios/release/libmapping_ffi.a
-      # Link libmapping_ffi.a into Xcode + disable network per `ios/Runner/Info.plist` (NSAllowsArbitraryLoads=false)
-      # + exclude sensitive screens from snapshots. Without signing, use --no-codesign to emit .app; IPA needs provisioning.
-      - name: flutter pub get
-        working-directory: ${{ env.APP_DIR }}
-        run: flutter pub get
-      - name: flutter build ios (no-codesign -> unsigned .app)
-        working-directory: ${{ env.APP_DIR }}
-        run: flutter build ios --release --no-codesign
-      - name: Note on IPA signing
-        run: echo "Signed IPA requires iOS signing secrets (cert + provisioning) + Xcode `flutter build ipa`. See app/docs/BUILD_RELEASE.md."
-      - name: Upload iOS artifacts
-        uses: actions/upload-artifact@v4
-        with:
-          name: ios
-          path: ${{ env.APP_DIR }}/build/ios/iphoneos/*.app
-          if-no-files-found: warn
-
-  # ---------------- Linux desktop (bonus; not in 4-platform MVP) ----------------
-  linux:
-    name: Linux (desktop)
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - name: Linux build deps
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev
-      - name: Flutter
-        uses: subosito/flutter-action@v2
-        with:
-          flutter-version: ${{ env.FLUTTER_VERSION }}
-          channel: stable
-      - name: Rust stable
-        uses: dtolnay/rust-toolchain@stable
-      - name: Preserve sources
+      - name: Preserve
         working-directory: ${{ env.APP_DIR }}
         run: mkdir -p /tmp/preserve && cp -r lib pubspec.yaml assets /tmp/preserve/ 2>/dev/null || true
       - name: flutter create
         working-directory: ${{ env.APP_DIR }}
-        run: flutter create . --project-name mnemonic2chinese --platforms=linux --no-pub
-      - name: Restore sources
+        run: flutter create . --project-name ${{ env.NAME }} --org ${{ env.ORG }} --platforms=ios --no-pub
+      - name: Restore
+        working-directory: ${{ env.APP_DIR }}
+        run: rm -rf lib pubspec.yaml assets && cp -r /tmp/preserve/lib /tmp/preserve/pubspec.yaml /tmp/preserve/assets . 2>/dev/null || true
+      - name: Build mapping-ffi staticlib
+        working-directory: ${{ env.CRATE_DIR }}
+        run: cargo build --release -p ${{ env.FFI_PKG }} --target aarch64-apple-ios
+      - name: flutter pub get
+        working-directory: ${{ env.APP_DIR }}
+        run: flutter pub get
+      - name: flutter build ios --no-codesign
+        working-directory: ${{ env.APP_DIR }}
+        run: flutter build ios --release --no-codesign
+      - name: Package single iOS artifact (UNSIGNED; signed IPA needs provisioning)
+        run: |
+          V="${{ needs.version.outputs.ver }}"
+          OUT="${{ env.NAME }}-${V}-ios-arm64-unsigned.zip"
+          (cd ${{ env.APP_DIR }}/build/ios/iphoneos && zip -qr "$GITHUB_WORKSPACE/$OUT" .) || true
+          ls -l "$OUT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.NAME }}-${{ needs.version.outputs.ver }}-ios-arm64-unsigned
+          path: ${{ env.NAME }}-${{ needs.version.outputs.ver }}-ios-arm64-unsigned.zip
+
+  # ---------------- Linux ----------------
+  linux:
+    needs: version
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq clang cmake ninja-build pkg-config libgtk-3-dev liblzma-dev
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: ${{ env.FLUTTER_VERSION }}
+          channel: stable
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Preserve
+        working-directory: ${{ env.APP_DIR }}
+        run: mkdir -p /tmp/preserve && cp -r lib pubspec.yaml assets /tmp/preserve/ 2>/dev/null || true
+      - name: flutter create
+        working-directory: ${{ env.APP_DIR }}
+        run: flutter create . --project-name ${{ env.NAME }} --org ${{ env.ORG }} --platforms=linux --no-pub
+      - name: Restore
         working-directory: ${{ env.APP_DIR }}
         run: rm -rf lib pubspec.yaml assets && cp -r /tmp/preserve/lib /tmp/preserve/pubspec.yaml /tmp/preserve/assets . 2>/dev/null || true
       - name: Build mapping-ffi.so
@@ -356,43 +320,40 @@ jobs:
       - name: flutter build linux
         working-directory: ${{ env.APP_DIR }}
         run: flutter build linux --release
-      - name: Place mapping_ffi.so
+      - name: Embed mapping-ffi.so
         run: cp ${{ env.CRATE_DIR }}/target/release/libmapping_ffi.so ${{ env.APP_DIR }}/build/linux/x64/release/bundle/libmapping_ffi.so
-      - name: Upload Linux artifacts
-        uses: actions/upload-artifact@v4
+      - name: Package single Linux artifact
+        run: |
+          V="${{ needs.version.outputs.ver }}"
+          OUT="${{ env.NAME }}-${V}-linux-x64.tar.gz"
+          tar -czf "$OUT" -C ${{ env.APP_DIR }}/build/linux/x64/release/bundle .
+          ls -l "$OUT"
+      - uses: actions/upload-artifact@v4
         with:
-          name: linux
-          path: ${{ env.APP_DIR }}/build/linux/x64/release/bundle/**
-          if-no-files-found: warn
+          name: ${{ env.NAME }}-${{ needs.version.outputs.ver }}-linux-x64
+          path: ${{ env.NAME }}-${{ needs.version.outputs.ver }}-linux-x64.tar.gz
 
-  # ---------------- Publish GitHub Release ----------------
+  # ---------------- Publish single Release with one file per platform ----------------
   release:
-    name: Publish Release
-    needs: [android, windows, macos, ios, linux]
+    needs: [version, android, windows, macos, ios, linux]
     runs-on: ubuntu-latest
     if: always()
     steps:
       - uses: actions/checkout@v4
-      - name: Download all artifacts
-        uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v4
         with:
           path: dist
-      - name: Flatten artifacts
+      - name: Collect single per-platform files
         run: |
           mkdir -p release-files
-          find dist -type f \( -name '*.apk' -o -name '*.aab' -o -name '*.exe' -o -name '*.msix' -o -name '*.dll' \
-            -o -name '*.app' -o -name '*.dmg' -o -name '*.ipa' -o -name '*.so' -o -name '*.dylib' -o -name '*.a' -o -name '*.zip' \) \
-            -exec cp {} release-files/ \; 2>/dev/null || true
-          # also archive full app dirs
-          cd dist && find . -maxdepth 1 -mindepth 1 -type d -exec sh -c 'tar -czf ../release-files/$(basename {}).tar.gz -C {} .' \; || true
-          ls -R release-files | head -50
-      - name: Create GitHub Release
-        uses: softprops/action-gh-release@v2
+          find dist -type f \( -name '*.apk' -o -name '*.zip' -o -name '*.dmg' -o -name '*.tar.gz' \) -exec cp {} release-files/ \;
+          ls -lh release-files
+      - uses: softprops/action-gh-release@v2
         with:
-          tag_name: ${{ inputs.tag || github.ref_name }}
-          name: ${{ inputs.tag || github.ref_name }}
+          tag_name: ${{ needs.version.outputs.ver }}
+          name: ${{ needs.version.outputs.ver }}
           generate_release_notes: true
-          files: release-files/**
+          files: release-files/*
           fail_on_unmatched_files: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
