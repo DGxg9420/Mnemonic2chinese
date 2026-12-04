@@ -147,7 +147,10 @@ pub unsafe extern "C" fn mapping_ffi_roundtrip(
     let json = from_c(table_json);
     let mnemonic = from_c(mnemonic);
     let res = (|| -> mapping_core::Result<serde_json::Value> {
-        let table = mapping_core::table::import_table(&json, &mapping_core::table::SignaturePolicy::IfPresent)?;
+        let table = mapping_core::table::import_table(
+            &json,
+            &mapping_core::table::SignaturePolicy::IfPresent,
+        )?;
         let wl = mapping_core::bip39::load_wordlist()?;
         let words = mapping_core::bip39::parse_mnemonic(&wl, &mnemonic)?;
         if words.len() != length {
@@ -179,9 +182,18 @@ pub unsafe extern "C" fn mapping_ffi_custom_output(
     let src = from_c(source_words_space_joined);
     let out = from_c(output_chars_concat);
     let res = (|| -> mapping_core::Result<serde_json::Value> {
-        let source_words: Vec<String> = src.split(' ').filter(|s| !s.is_empty()).map(|s| s.to_string()).collect();
+        let source_words: Vec<String> = src
+            .split(' ')
+            .filter(|s| !s.is_empty())
+            .map(|s| s.to_string())
+            .collect();
         let output_chars: Vec<String> = out.chars().map(|c| c.to_string()).collect();
-        let t = mapping_core::table::generate_table_with_reservations(&source_words, &output_chars, &tv, &tid)?;
+        let t = mapping_core::table::generate_table_with_reservations(
+            &source_words,
+            &output_chars,
+            &tv,
+            &tid,
+        )?;
         serde_json::to_value(&t).map_err(|_| mapping_core::Error::Serialization("json".into()))
     })();
     match res {
@@ -202,7 +214,10 @@ pub unsafe extern "C" fn mapping_ffi_sign_table(
     let json = from_c(table_json);
     let key = from_c(secret_key_hex);
     let res = (|| -> mapping_core::Result<serde_json::Value> {
-        let table = mapping_core::table::import_table(&json, &mapping_core::table::SignaturePolicy::IfPresent)?;
+        let table = mapping_core::table::import_table(
+            &json,
+            &mapping_core::table::SignaturePolicy::IfPresent,
+        )?;
         let signed = mapping_core::sign::sign_table(&table, &key)?;
         serde_json::to_value(&signed).map_err(|_| mapping_core::Error::Serialization("json".into()))
     })();
