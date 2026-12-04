@@ -348,6 +348,10 @@ jobs:
           mkdir -p release-files
           find dist -type f \( -name '*.apk' -o -name '*.zip' -o -name '*.dmg' -o -name '*.tar.gz' \) -exec cp {} release-files/ \;
           ls -lh release-files
+      - name: Clear existing release assets (one-per-platform output)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh release delete "${{ needs.version.outputs.ver }}" --yes --cleanup-tag=false 2>/dev/null || true
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ needs.version.outputs.ver }}
