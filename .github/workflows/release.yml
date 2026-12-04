@@ -144,9 +144,13 @@ jobs:
   # ---------------- Windows (.exe; .msix optional) ----------------
   windows:
     name: Windows (exe)
-    runs-on: windows-latest
+    runs-on: windows-2022
     steps:
       - uses: actions/checkout@v4
+      - name: Setup MSVC (Visual Studio C++ for CMake)
+        uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
       - name: Flutter
         uses: subosito/flutter-action@v2
         with:
