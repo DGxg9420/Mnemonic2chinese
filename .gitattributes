@@ -1,0 +1,13 @@
+* text=auto eol=lf
+# vendored crates: byte-exact, no line-ending conversion (cargo checksums!)
+app/vendor/** -text
+vendor/** -text
+# binary
+*.jks -text
+*.keystore -text
+*.png -text
+*.jar -text
+*.so -text
+*.a -text
+*.dll -text
+*.dylib -text
