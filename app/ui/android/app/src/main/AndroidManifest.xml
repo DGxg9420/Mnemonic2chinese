@@ -7,8 +7,7 @@
       android:icon="@mipmap/ic_launcher"
       android:allowBackup="false"
       android:fullBackupContent="false"
-      android:usesCleartextTraffic="false"
-      android:secureOn="true">
+      android:usesCleartextTraffic="false">
     <!-- sensitive screens excluded from recents preview -->
     <activity android:name=".MainActivity" android:exported="true"
         android:launchMode="singleTask"

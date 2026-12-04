@@ -160,8 +160,8 @@ jobs:
         working-directory: ${{ env.APP_DIR }}
         shell: pwsh
         run: |
-          mkdir "$env:TEMP/preserve"
-          cp -r lib pubspec.yaml assets "$env:TEMP/preserve/" -ErrorAction SilentlyContinue
+          mkdir "$env:TEMP/preserve" -Force | Out-Null
+          Copy-Item -Recurse -Path lib,pubspec.yaml,assets -Destination "$env:TEMP/preserve/" -ErrorAction SilentlyContinue
       - name: flutter create
         working-directory: ${{ env.APP_DIR }}
         shell: pwsh
@@ -170,8 +170,8 @@ jobs:
         working-directory: ${{ env.APP_DIR }}
         shell: pwsh
         run: |
-          rm -rf lib pubspec.yaml assets
-          cp -r "$env:TEMP/preserve/lib" "$env:TEMP/preserve/pubspec.yaml" "$env:TEMP/preserve/assets" . -ErrorAction SilentlyContinue
+          Remove-Item -Recurse -Force lib,pubspec.yaml,assets -ErrorAction SilentlyContinue
+          Copy-Item -Recurse -Path "$env:TEMP/preserve/lib","$env:TEMP/preserve/pubspec.yaml","$env:TEMP/preserve/assets" -Destination . -ErrorAction SilentlyContinue
       - name: Build mapping-ffi.dll
         working-directory: ${{ env.CRATE_DIR }}
         shell: pwsh
