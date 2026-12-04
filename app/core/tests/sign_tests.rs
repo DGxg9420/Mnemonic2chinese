@@ -69,7 +69,11 @@ fn tamper_after_signing_rejected() {
     // flip signature bytes
     let (mut t3, _sk3, _pk3) = signed();
     let mut sig = t3.signature.take().unwrap();
-    sig.signature = format!("{}0", &sig.signature[..sig.signature.len() - 1]);
+    // deterministic tamper: flip first hex nibble to a different value
+    let first = sig.signature.chars().next().unwrap();
+    let replacement = if first == '0' { '1' } else { '0' };
+    sig.signature = format!("{}{}", replacement, &sig.signature[1..]);
+    assert_ne!(sig.signature, ""); // changed
     t3.signature = Some(sig);
     assert!(verify_table_signature(&t3, None).is_err());
     // wrong algorithm
