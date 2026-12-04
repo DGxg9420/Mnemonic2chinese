@@ -1,0 +1,15 @@
+[package]
+name = "mapping-ffi"
+description = "C ABI FFI bridge for Flutter. Security logic lives ONLY in mapping-core."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+name = "mapping_ffi"
+crate-type = ["cdylib", "staticlib"]
+
+[dependencies]
+mapping-core = { path = "../core" }
+serde_json = "1"

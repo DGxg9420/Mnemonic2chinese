@@ -1,0 +1,6 @@
+# Offline: use vendored sources; no network at build time.
+[source.crates-io]
+replace-with = "vendored-sources"
+
+[source.vendored-sources]
+directory = "vendor"

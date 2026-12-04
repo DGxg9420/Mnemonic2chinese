@@ -1,0 +1,19 @@
+{
+  "note": "NON-REAL test vector. NOT for real funds. From DEVELOPMENT_PLAN section 8.",
+  "mnemonic": "oval mechanic exhaust comfort stumble grit cream cause liquid medal avocado tonight",
+  "output": "我是老师爱吃大米不要你管",
+  "mapping": {
+    "oval": "我",
+    "mechanic": "是",
+    "exhaust": "老",
+    "comfort": "师",
+    "stumble": "爱",
+    "grit": "吃",
+    "cream": "大",
+    "cause": "米",
+    "liquid": "不",
+    "medal": "要",
+    "avocado": "你",
+    "tonight": "管"
+  }
+}

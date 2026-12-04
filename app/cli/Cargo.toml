@@ -1,0 +1,16 @@
+[package]
+name = "mapping"
+description = "Offline CLI for strict-bijection BIP39-English -> 2048 Chinese mapping"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[[bin]]
+name = "mapping"
+path = "src/main.rs"
+
+[dependencies]
+mapping-core = { path = "../core" }
+serde_json = "1"
+rand = { version = "0.8", features = ["getrandom"] }

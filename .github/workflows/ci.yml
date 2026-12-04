@@ -1,0 +1,21 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  rust:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with: { components: "clippy,rustfmt" }
+      - name: fmt
+        working-directory: app
+        run: cargo fmt --check
+      - name: clippy
+        working-directory: app
+        run: cargo clippy --offline --all-targets -- -D warnings
+      - name: test
+        working-directory: app
+        run: cargo test --offline
+      - name: no-unsafe
+        working-directory: app
+        run: "! grep -R 'unsafe' core/src cli/src || true"

@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/mapping-table-v1.schema.json",
+  "title": "Mapping table schema v1 (BIP39-English -> common-chinese-2048)",
+  "description": "Offline strict-bijection mapping table. Contains NO secrets. schema_version=1. See app/docs/TABLE_SPEC.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "table_version",
+    "table_id",
+    "protocol",
+    "protocol_id",
+    "protocol_version",
+    "source_wordlist",
+    "source_wordlist_sha256",
+    "source_count",
+    "source_normalization",
+    "mnemonic_lengths",
+    "output_charset",
+    "output_charset_version",
+    "output_charset_sha256",
+    "output_count",
+    "output_normalization",
+    "entries",
+    "custom_reservations",
+    "table_sha256"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "table_version": { "type": "string", "minLength": 1 },
+    "table_id": { "type": "string", "minLength": 1 },
+    "protocol": { "const": "BIP39" },
+    "protocol_id": { "const": "bip39-en" },
+    "protocol_version": { "const": "standard-english" },
+    "source_wordlist": { "const": "BIP39-English" },
+    "source_wordlist_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$", "const": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda" },
+    "source_count": { "const": 2048 },
+    "source_normalization": { "const": "lowercase-exact-bip39" },
+    "mnemonic_lengths": { "const": [12, 15, 18, 21, 24] },
+    "output_charset": { "const": "common-chinese-2048" },
+    "output_charset_version": { "type": "string", "minLength": 1 },
+    "output_charset_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "output_count": { "const": 2048 },
+    "output_normalization": { "const": "NFC" },
+    "entries": {
+      "type": "array",
+      "minItems": 2048,
+      "maxItems": 2048,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source", "output"],
+        "properties": {
+          "source": { "type": "string", "description": "official BIP39 English word (public protocol word)" },
+          "output": { "type": "string", "minLength": 1, "maxLength": 1, "description": "single NFC Chinese alias from common-chinese-2048" }
+        }
+      }
+    },
+    "custom_reservations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["source", "output", "position", "note"],
+        "properties": {
+          "source": { "type": "string" },
+          "output": { "type": "string", "minLength": 1, "maxLength": 1 },
+          "position": { "type": "integer", "minimum": 1 },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "table_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "signature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["algorithm", "public_key", "signature"],
+      "properties": {
+        "algorithm": { "const": "ed25519" },
+        "public_key": { "type": "string", "pattern": "^[0-9a-fA-F]{64}$" },
+        "signature": { "type": "string", "pattern": "^[0-9a-fA-F]{128}$" }
+      }
+    }
+  },
+  "not": {
+    "anyOf": [
+      { "required": ["mnemonic"] },
+      { "required": ["real_mnemonic"] },
+      { "required": ["source_words"] },
+      { "required": ["output_sentence"] },
+      { "required": ["seed"] },
+      { "required": ["private_key"] },
+      { "required": ["secret_key"] },
+      { "required": ["passphrase"] },
+      { "required": ["bip39_passphrase"] },
+      { "required": ["wallet_backup"] },
+      { "required": ["rng_state"] },
+      { "required": ["entropy"] }
+    ]
+  }
+}

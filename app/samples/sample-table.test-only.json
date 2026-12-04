@@ -1,0 +1,8220 @@
+{
+  "schema_version": 1,
+  "table_version": "1.0.0-test",
+  "table_id": "test-only-sample-not-for-funds",
+  "protocol": "BIP39",
+  "protocol_id": "bip39-en",
+  "protocol_version": "standard-english",
+  "source_wordlist": "BIP39-English",
+  "source_wordlist_sha256": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda",
+  "source_count": 2048,
+  "source_normalization": "lowercase-exact-bip39",
+  "mnemonic_lengths": [
+    12,
+    15,
+    18,
+    21,
+    24
+  ],
+  "output_charset": "common-chinese-2048",
+  "output_charset_version": "1.0.0",
+  "output_charset_sha256": "0a162aa369d166f947914b003e5d972eea08bcf5c260609fa4e688acd8f4b82e",
+  "output_count": 2048,
+  "output_normalization": "NFC",
+  "entries": [
+    {
+      "source": "abandon",
+      "output": "论"
+    },
+    {
+      "source": "ability",
+      "output": "抱"
+    },
+    {
+      "source": "able",
+      "output": "似"
+    },
+    {
+      "source": "about",
+      "output": "阁"
+    },
+    {
+      "source": "above",
+      "output": "山"
+    },
+    {
+      "source": "absent",
+      "output": "含"
+    },
+    {
+      "source": "absorb",
+      "output": "壶"
+    },
+    {
+      "source": "abstract",
+      "output": "冉"
+    },
+    {
+      "source": "absurd",
+      "output": "胸"
+    },
+    {
+      "source": "abuse",
+      "output": "俘"
+    },
+    {
+      "source": "access",
+      "output": "疚"
+    },
+    {
+      "source": "accident",
+      "output": "茉"
+    },
+    {
+      "source": "account",
+      "output": "芯"
+    },
+    {
+      "source": "accuse",
+      "output": "迄"
+    },
+    {
+      "source": "achieve",
+      "output": "小"
+    },
+    {
+      "source": "acid",
+      "output": "们"
+    },
+    {
+      "source": "acoustic",
+      "output": "皆"
+    },
+    {
+      "source": "acquire",
+      "output": "何"
+    },
+    {
+      "source": "across",
+      "output": "北"
+    },
+    {
+      "source": "act",
+      "output": "芦"
+    },
+    {
+      "source": "action",
+      "output": "损"
+    },
+    {
+      "source": "actor",
+      "output": "贿"
+    },
+    {
+      "source": "actress",
+      "output": "鸵"
+    },
+    {
+      "source": "actual",
+      "output": "妨"
+    },
+    {
+      "source": "adapt",
+      "output": "钉"
+    },
+    {
+      "source": "add",
+      "output": "虫"
+    },
+    {
+      "source": "addict",
+      "output": "钧"
+    },
+    {
+      "source": "address",
+      "output": "吹"
+    },
+    {
+      "source": "adjust",
+      "output": "屎"
+    },
+    {
+      "source": "admit",
+      "output": "座"
+    },
+    {
+      "source": "adult",
+      "output": "机"
+    },
+    {
+      "source": "advance",
+      "output": "吕"
+    },
+    {
+      "source": "advice",
+      "output": "肺"
+    },
+    {
+      "source": "aerobic",
+      "output": "单"
+    },
+    {
+      "source": "affair",
+      "output": "甚"
+    },
+    {
+      "source": "afford",
+      "output": "蚣"
+    },
+    {
+      "source": "afraid",
+      "output": "组"
+    },
+    {
+      "source": "again",
+      "output": "研"
+    },
+    {
+      "source": "age",
+      "output": "哈"
+    },
+    {
+      "source": "agent",
+      "output": "捕"
+    },
+    {
+      "source": "agree",
+      "output": "己"
+    },
+    {
+      "source": "ahead",
+      "output": "江"
+    },
+    {
+      "source": "aim",
+      "output": "扎"
+    },
+    {
+      "source": "air",
+      "output": "择"
+    },
+    {
+      "source": "airport",
+      "output": "晌"
+    },
+    {
+      "source": "aisle",
+      "output": "仑"
+    },
+    {
+      "source": "alarm",
+      "output": "准"
+    },
+    {
+      "source": "album",
+      "output": "岁"
+    },
+    {
+      "source": "alcohol",
+      "output": "抑"
+    },
+    {
+      "source": "alert",
+      "output": "枕"
+    },
+    {
+      "source": "alien",
+      "output": "盹"
+    },
+    {
+      "source": "all",
+      "output": "呀"
+    },
+    {
+      "source": "alley",
+      "output": "吃"
+    },
+    {
+      "source": "allow",
+      "output": "诱"
+    },
+    {
+      "source": "almost",
+      "output": "挺"
+    },
+    {
+      "source": "alone",
+      "output": "草"
+    },
+    {
+      "source": "alpha",
+      "output": "咬"
+    },
+    {
+      "source": "already",
+      "output": "苞"
+    },
+    {
+      "source": "also",
+      "output": "匀"
+    },
+    {
+      "source": "alter",
+      "output": "亡"
+    },
+    {
+      "source": "always",
+      "output": "贱"
+    },
+    {
+      "source": "amateur",
+      "output": "中"
+    },
+    {
+      "source": "amazing",
+      "output": "妒"
+    },
+    {
+      "source": "among",
+      "output": "凉"
+    },
+    {
+      "source": "amount",
+      "output": "欢"
+    },
+    {
+      "source": "amused",
+      "output": "很"
+    },
+    {
+      "source": "analyst",
+      "output": "印"
+    },
+    {
+      "source": "anchor",
+      "output": "丧"
+    },
+    {
+      "source": "ancient",
+      "output": "奈"
+    },
+    {
+      "source": "anger",
+      "output": "平"
+    },
+    {
+      "source": "angle",
+      "output": "吏"
+    },
+    {
+      "source": "angry",
+      "output": "力"
+    },
+    {
+      "source": "animal",
+      "output": "蚤"
+    },
+    {
+      "source": "ankle",
+      "output": "责"
+    },
+    {
+      "source": "announce",
+      "output": "邻"
+    },
+    {
+      "source": "annual",
+      "output": "吠"
+    },
+    {
+      "source": "another",
+      "output": "桂"
+    },
+    {
+      "source": "answer",
+      "output": "咒"
+    },
+    {
+      "source": "antenna",
+      "output": "师"
+    },
+    {
+      "source": "antique",
+      "output": "途"
+    },
+    {
+      "source": "anxiety",
+      "output": "卧"
+    },
+    {
+      "source": "any",
+      "output": "达"
+    },
+    {
+      "source": "apart",
+      "output": "烈"
+    },
+    {
+      "source": "apology",
+      "output": "于"
+    },
+    {
+      "source": "appear",
+      "output": "封"
+    },
+    {
+      "source": "apple",
+      "output": "除"
+    },
+    {
+      "source": "approve",
+      "output": "根"
+    },
+    {
+      "source": "april",
+      "output": "贯"
+    },
+    {
+      "source": "arch",
+      "output": "洋"
+    },
+    {
+      "source": "arctic",
+      "output": "赤"
+    },
+    {
+      "source": "area",
+      "output": "坊"
+    },
+    {
+      "source": "arena",
+      "output": "茶"
+    },
+    {
+      "source": "argue",
+      "output": "材"
+    },
+    {
+      "source": "arm",
+      "output": "里"
+    },
+    {
+      "source": "armed",
+      "output": "齐"
+    },
+    {
+      "source": "armor",
+      "output": "死"
+    },
+    {
+      "source": "army",
+      "output": "结"
+    },
+    {
+      "source": "around",
+      "output": "芥"
+    },
+    {
+      "source": "arrange",
+      "output": "伍"
+    },
+    {
+      "source": "arrest",
+      "output": "牙"
+    },
+    {
+      "source": "arrive",
+      "output": "姻"
+    },
+    {
+      "source": "arrow",
+      "output": "厌"
+    },
+    {
+      "source": "art",
+      "output": "受"
+    },
+    {
+      "source": "artefact",
+      "output": "十"
+    },
+    {
+      "source": "artist",
+      "output": "巨"
+    },
+    {
+      "source": "artwork",
+      "output": "购"
+    },
+    {
+      "source": "ask",
+      "output": "酉"
+    },
+    {
+      "source": "aspect",
+      "output": "词"
+    },
+    {
+      "source": "assault",
+      "output": "抓"
+    },
+    {
+      "source": "asset",
+      "output": "务"
+    },
+    {
+      "source": "assist",
+      "output": "哆"
+    },
+    {
+      "source": "assume",
+      "output": "身"
+    },
+    {
+      "source": "asthma",
+      "output": "创"
+    },
+    {
+      "source": "athlete",
+      "output": "克"
+    },
+    {
+      "source": "atom",
+      "output": "拼"
+    },
+    {
+      "source": "attack",
+      "output": "柑"
+    },
+    {
+      "source": "attend",
+      "output": "晒"
+    },
+    {
+      "source": "attitude",
+      "output": "拜"
+    },
+    {
+      "source": "attract",
+      "output": "绎"
+    },
+    {
+      "source": "auction",
+      "output": "乙"
+    },
+    {
+      "source": "audit",
+      "output": "夷"
+    },
+    {
+      "source": "august",
+      "output": "骄"
+    },
+    {
+      "source": "aunt",
+      "output": "蚪"
+    },
+    {
+      "source": "author",
+      "output": "韧"
+    },
+    {
+      "source": "auto",
+      "output": "诚"
+    },
+    {
+      "source": "autumn",
+      "output": "侨"
+    },
+    {
+      "source": "average",
+      "output": "牢"
+    },
+    {
+      "source": "avocado",
+      "output": "趴"
+    },
+    {
+      "source": "avoid",
+      "output": "炒"
+    },
+    {
+      "source": "awake",
+      "output": "坯"
+    },
+    {
+      "source": "aware",
+      "output": "什"
+    },
+    {
+      "source": "away",
+      "output": "逝"
+    },
+    {
+      "source": "awesome",
+      "output": "垒"
+    },
+    {
+      "source": "awful",
+      "output": "癸"
+    },
+    {
+      "source": "awkward",
+      "output": "附"
+    },
+    {
+      "source": "axis",
+      "output": "俐"
+    },
+    {
+      "source": "baby",
+      "output": "川"
+    },
+    {
+      "source": "bachelor",
+      "output": "亚"
+    },
+    {
+      "source": "bacon",
+      "output": "支"
+    },
+    {
+      "source": "badge",
+      "output": "兑"
+    },
+    {
+      "source": "bag",
+      "output": "牛"
+    },
+    {
+      "source": "balance",
+      "output": "洗"
+    },
+    {
+      "source": "balcony",
+      "output": "哟"
+    },
+    {
+      "source": "ball",
+      "output": "竿"
+    },
+    {
+      "source": "bamboo",
+      "output": "仙"
+    },
+    {
+      "source": "banana",
+      "output": "守"
+    },
+    {
+      "source": "banner",
+      "output": "栏"
+    },
+    {
+      "source": "bar",
+      "output": "耘"
+    },
+    {
+      "source": "barely",
+      "output": "荣"
+    },
+    {
+      "source": "bargain",
+      "output": "作"
+    },
+    {
+      "source": "barrel",
+      "output": "龙"
+    },
+    {
+      "source": "base",
+      "output": "爹"
+    },
+    {
+      "source": "basic",
+      "output": "挣"
+    },
+    {
+      "source": "basket",
+      "output": "幻"
+    },
+    {
+      "source": "battle",
+      "output": "忘"
+    },
+    {
+      "source": "beach",
+      "output": "凡"
+    },
+    {
+      "source": "bean",
+      "output": "点"
+    },
+    {
+      "source": "beauty",
+      "output": "匈"
+    },
+    {
+      "source": "because",
+      "output": "贡"
+    },
+    {
+      "source": "become",
+      "output": "贵"
+    },
+    {
+      "source": "beef",
+      "output": "俗"
+    },
+    {
+      "source": "before",
+      "output": "恢"
+    },
+    {
+      "source": "begin",
+      "output": "贮"
+    },
+    {
+      "source": "behave",
+      "output": "析"
+    },
+    {
+      "source": "behind",
+      "output": "辛"
+    },
+    {
+      "source": "believe",
+      "output": "娄"
+    },
+    {
+      "source": "below",
+      "output": "水"
+    },
+    {
+      "source": "belt",
+      "output": "峡"
+    },
+    {
+      "source": "bench",
+      "output": "驯"
+    },
+    {
+      "source": "benefit",
+      "output": "柳"
+    },
+    {
+      "source": "best",
+      "output": "峰"
+    },
+    {
+      "source": "betray",
+      "output": "芜"
+    },
+    {
+      "source": "better",
+      "output": "种"
+    },
+    {
+      "source": "between",
+      "output": "话"
+    },
+    {
+      "source": "beyond",
+      "output": "再"
+    },
+    {
+      "source": "bicycle",
+      "output": "鱼"
+    },
+    {
+      "source": "bid",
+      "output": "祖"
+    },
+    {
+      "source": "bike",
+      "output": "昆"
+    },
+    {
+      "source": "bind",
+      "output": "币"
+    },
+    {
+      "source": "biology",
+      "output": "闯"
+    },
+    {
+      "source": "bird",
+      "output": "拎"
+    },
+    {
+      "source": "birth",
+      "output": "且"
+    },
+    {
+      "source": "bitter",
+      "output": "钾"
+    },
+    {
+      "source": "black",
+      "output": "甸"
+    },
+    {
+      "source": "blade",
+      "output": "几"
+    },
+    {
+      "source": "blame",
+      "output": "披"
+    },
+    {
+      "source": "blanket",
+      "output": "郎"
+    },
+    {
+      "source": "blast",
+      "output": "号"
+    },
+    {
+      "source": "bleak",
+      "output": "自"
+    },
+    {
+      "source": "bless",
+      "output": "到"
+    },
+    {
+      "source": "blind",
+      "output": "订"
+    },
+    {
+      "source": "blood",
+      "output": "失"
+    },
+    {
+      "source": "blossom",
+      "output": "殃"
+    },
+    {
+      "source": "blouse",
+      "output": "尖"
+    },
+    {
+      "source": "blue",
+      "output": "枯"
+    },
+    {
+      "source": "blur",
+      "output": "别"
+    },
+    {
+      "source": "blush",
+      "output": "址"
+    },
+    {
+      "source": "board",
+      "output": "省"
+    },
+    {
+      "source": "boat",
+      "output": "呜"
+    },
+    {
+      "source": "body",
+      "output": "该"
+    },
+    {
+      "source": "boil",
+      "output": "叽"
+    },
+    {
+      "source": "bomb",
+      "output": "言"
+    },
+    {
+      "source": "bone",
+      "output": "希"
+    },
+    {
+      "source": "bonus",
+      "output": "幸"
+    },
+    {
+      "source": "book",
+      "output": "栈"
+    },
+    {
+      "source": "boost",
+      "output": "污"
+    },
+    {
+      "source": "border",
+      "output": "枢"
+    },
+    {
+      "source": "boring",
+      "output": "驹"
+    },
+    {
+      "source": "borrow",
+      "output": "旭"
+    },
+    {
+      "source": "boss",
+      "output": "诗"
+    },
+    {
+      "source": "bottom",
+      "output": "茵"
+    },
+    {
+      "source": "bounce",
+      "output": "爷"
+    },
+    {
+      "source": "box",
+      "output": "成"
+    },
+    {
+      "source": "boy",
+      "output": "倚"
+    },
+    {
+      "source": "bracket",
+      "output": "前"
+    },
+    {
+      "source": "brain",
+      "output": "充"
+    },
+    {
+      "source": "brand",
+      "output": "吟"
+    },
+    {
+      "source": "brass",
+      "output": "委"
+    },
+    {
+      "source": "brave",
+      "output": "捡"
+    },
+    {
+      "source": "bread",
+      "output": "纪"
+    },
+    {
+      "source": "breeze",
+      "output": "吴"
+    },
+    {
+      "source": "brick",
+      "output": "荫"
+    },
+    {
+      "source": "bridge",
+      "output": "恃"
+    },
+    {
+      "source": "brief",
+      "output": "灵"
+    },
+    {
+      "source": "bright",
+      "output": "批"
+    },
+    {
+      "source": "bring",
+      "output": "我"
+    },
+    {
+      "source": "brisk",
+      "output": "症"
+    },
+    {
+      "source": "broccoli",
+      "output": "异"
+    },
+    {
+      "source": "broken",
+      "output": "县"
+    },
+    {
+      "source": "bronze",
+      "output": "绝"
+    },
+    {
+      "source": "broom",
+      "output": "严"
+    },
+    {
+      "source": "brother",
+      "output": "可"
+    },
+    {
+      "source": "brown",
+      "output": "苟"
+    },
+    {
+      "source": "brush",
+      "output": "饭"
+    },
+    {
+      "source": "bubble",
+      "output": "防"
+    },
+    {
+      "source": "buddy",
+      "output": "罗"
+    },
+    {
+      "source": "budget",
+      "output": "兵"
+    },
+    {
+      "source": "buffalo",
+      "output": "虏"
+    },
+    {
+      "source": "build",
+      "output": "胳"
+    },
+    {
+      "source": "bulb",
+      "output": "牺"
+    },
+    {
+      "source": "bulk",
+      "output": "宗"
+    },
+    {
+      "source": "bullet",
+      "output": "舍"
+    },
+    {
+      "source": "bundle",
+      "output": "皇"
+    },
+    {
+      "source": "bunker",
+      "output": "咪"
+    },
+    {
+      "source": "burden",
+      "output": "恒"
+    },
+    {
+      "source": "burger",
+      "output": "卦"
+    },
+    {
+      "source": "burst",
+      "output": "穿"
+    },
+    {
+      "source": "bus",
+      "output": "这"
+    },
+    {
+      "source": "business",
+      "output": "侯"
+    },
+    {
+      "source": "busy",
+      "output": "坎"
+    },
+    {
+      "source": "butter",
+      "output": "比"
+    },
+    {
+      "source": "buyer",
+      "output": "医"
+    },
+    {
+      "source": "buzz",
+      "output": "帆"
+    },
+    {
+      "source": "cabbage",
+      "output": "伪"
+    },
+    {
+      "source": "cabin",
+      "output": "颂"
+    },
+    {
+      "source": "cable",
+      "output": "识"
+    },
+    {
+      "source": "cactus",
+      "output": "优"
+    },
+    {
+      "source": "cage",
+      "output": "恶"
+    },
+    {
+      "source": "cake",
+      "output": "胎"
+    },
+    {
+      "source": "call",
+      "output": "刑"
+    },
+    {
+      "source": "calm",
+      "output": "团"
+    },
+    {
+      "source": "camera",
+      "output": "国"
+    },
+    {
+      "source": "camp",
+      "output": "佩"
+    },
+    {
+      "source": "can",
+      "output": "牧"
+    },
+    {
+      "source": "canal",
+      "output": "送"
+    },
+    {
+      "source": "cancel",
+      "output": "口"
+    },
+    {
+      "source": "candy",
+      "output": "约"
+    },
+    {
+      "source": "cannon",
+      "output": "卡"
+    },
+    {
+      "source": "canoe",
+      "output": "设"
+    },
+    {
+      "source": "canvas",
+      "output": "幼"
+    },
+    {
+      "source": "canyon",
+      "output": "图"
+    },
+    {
+      "source": "capable",
+      "output": "倍"
+    },
+    {
+      "source": "capital",
+      "output": "迟"
+    },
+    {
+      "source": "captain",
+      "output": "闭"
+    },
+    {
+      "source": "car",
+      "output": "挚"
+    },
+    {
+      "source": "carbon",
+      "output": "唠"
+    },
+    {
+      "source": "card",
+      "output": "岩"
+    },
+    {
+      "source": "cargo",
+      "output": "诊"
+    },
+    {
+      "source": "carpet",
+      "output": "丽"
+    },
+    {
+      "source": "carry",
+      "output": "向"
+    },
+    {
+      "source": "cart",
+      "output": "斤"
+    },
+    {
+      "source": "case",
+      "output": "唤"
+    },
+    {
+      "source": "cash",
+      "output": "役"
+    },
+    {
+      "source": "casino",
+      "output": "予"
+    },
+    {
+      "source": "castle",
+      "output": "挨"
+    },
+    {
+      "source": "casual",
+      "output": "存"
+    },
+    {
+      "source": "cat",
+      "output": "宠"
+    },
+    {
+      "source": "catalog",
+      "output": "为"
+    },
+    {
+      "source": "catch",
+      "output": "抄"
+    },
+    {
+      "source": "category",
+      "output": "京"
+    },
+    {
+      "source": "cattle",
+      "output": "肛"
+    },
+    {
+      "source": "caught",
+      "output": "射"
+    },
+    {
+      "source": "cause",
+      "output": "蚕"
+    },
+    {
+      "source": "caution",
+      "output": "乌"
+    },
+    {
+      "source": "cave",
+      "output": "语"
+    },
+    {
+      "source": "ceiling",
+      "output": "未"
+    },
+    {
+      "source": "celery",
+      "output": "峨"
+    },
+    {
+      "source": "cement",
+      "output": "沼"
+    },
+    {
+      "source": "census",
+      "output": "边"
+    },
+    {
+      "source": "century",
+      "output": "阶"
+    },
+    {
+      "source": "cereal",
+      "output": "疮"
+    },
+    {
+      "source": "certain",
+      "output": "勉"
+    },
+    {
+      "source": "chair",
+      "output": "足"
+    },
+    {
+      "source": "chalk",
+      "output": "巳"
+    },
+    {
+      "source": "champion",
+      "output": "挖"
+    },
+    {
+      "source": "change",
+      "output": "沛"
+    },
+    {
+      "source": "chaos",
+      "output": "朵"
+    },
+    {
+      "source": "chapter",
+      "output": "归"
+    },
+    {
+      "source": "charge",
+      "output": "法"
+    },
+    {
+      "source": "chase",
+      "output": "病"
+    },
+    {
+      "source": "chat",
+      "output": "狰"
+    },
+    {
+      "source": "cheap",
+      "output": "沮"
+    },
+    {
+      "source": "check",
+      "output": "示"
+    },
+    {
+      "source": "cheese",
+      "output": "废"
+    },
+    {
+      "source": "chef",
+      "output": "伙"
+    },
+    {
+      "source": "cherry",
+      "output": "沪"
+    },
+    {
+      "source": "chest",
+      "output": "姓"
+    },
+    {
+      "source": "chicken",
+      "output": "串"
+    },
+    {
+      "source": "chief",
+      "output": "刚"
+    },
+    {
+      "source": "child",
+      "output": "秃"
+    },
+    {
+      "source": "chimney",
+      "output": "直"
+    },
+    {
+      "source": "choice",
+      "output": "旅"
+    },
+    {
+      "source": "choose",
+      "output": "侧"
+    },
+    {
+      "source": "chronic",
+      "output": "压"
+    },
+    {
+      "source": "chuckle",
+      "output": "勇"
+    },
+    {
+      "source": "chunk",
+      "output": "玩"
+    },
+    {
+      "source": "churn",
+      "output": "哮"
+    },
+    {
+      "source": "cigar",
+      "output": "因"
+    },
+    {
+      "source": "cinnamon",
+      "output": "午"
+    },
+    {
+      "source": "circle",
+      "output": "民"
+    },
+    {
+      "source": "citizen",
+      "output": "恭"
+    },
+    {
+      "source": "city",
+      "output": "留"
+    },
+    {
+      "source": "civil",
+      "output": "桔"
+    },
+    {
+      "source": "claim",
+      "output": "进"
+    },
+    {
+      "source": "clap",
+      "output": "引"
+    },
+    {
+      "source": "clarify",
+      "output": "翅"
+    },
+    {
+      "source": "claw",
+      "output": "目"
+    },
+    {
+      "source": "clay",
+      "output": "枪"
+    },
+    {
+      "source": "clean",
+      "output": "间"
+    },
+    {
+      "source": "clerk",
+      "output": "近"
+    },
+    {
+      "source": "clever",
+      "output": "佑"
+    },
+    {
+      "source": "click",
+      "output": "练"
+    },
+    {
+      "source": "client",
+      "output": "亩"
+    },
+    {
+      "source": "cliff",
+      "output": "视"
+    },
+    {
+      "source": "climb",
+      "output": "柿"
+    },
+    {
+      "source": "clinic",
+      "output": "删"
+    },
+    {
+      "source": "clip",
+      "output": "九"
+    },
+    {
+      "source": "clock",
+      "output": "咳"
+    },
+    {
+      "source": "clog",
+      "output": "势"
+    },
+    {
+      "source": "close",
+      "output": "奖"
+    },
+    {
+      "source": "cloth",
+      "output": "晃"
+    },
+    {
+      "source": "cloud",
+      "output": "戒"
+    },
+    {
+      "source": "clown",
+      "output": "邪"
+    },
+    {
+      "source": "club",
+      "output": "肠"
+    },
+    {
+      "source": "clump",
+      "output": "叁"
+    },
+    {
+      "source": "cluster",
+      "output": "劝"
+    },
+    {
+      "source": "clutch",
+      "output": "性"
+    },
+    {
+      "source": "coach",
+      "output": "厚"
+    },
+    {
+      "source": "coast",
+      "output": "矛"
+    },
+    {
+      "source": "coconut",
+      "output": "迁"
+    },
+    {
+      "source": "code",
+      "output": "绕"
+    },
+    {
+      "source": "coffee",
+      "output": "修"
+    },
+    {
+      "source": "coil",
+      "output": "唇"
+    },
+    {
+      "source": "coin",
+      "output": "泞"
+    },
+    {
+      "source": "collect",
+      "output": "帖"
+    },
+    {
+      "source": "color",
+      "output": "肚"
+    },
+    {
+      "source": "column",
+      "output": "闸"
+    },
+    {
+      "source": "combine",
+      "output": "苛"
+    },
+    {
+      "source": "come",
+      "output": "冯"
+    },
+    {
+      "source": "comfort",
+      "output": "星"
+    },
+    {
+      "source": "comic",
+      "output": "贩"
+    },
+    {
+      "source": "common",
+      "output": "另"
+    },
+    {
+      "source": "company",
+      "output": "迅"
+    },
+    {
+      "source": "concert",
+      "output": "绑"
+    },
+    {
+      "source": "conduct",
+      "output": "芋"
+    },
+    {
+      "source": "confirm",
+      "output": "侥"
+    },
+    {
+      "source": "congress",
+      "output": "邮"
+    },
+    {
+      "source": "connect",
+      "output": "也"
+    },
+    {
+      "source": "consider",
+      "output": "铅"
+    },
+    {
+      "source": "control",
+      "output": "井"
+    },
+    {
+      "source": "convince",
+      "output": "片"
+    },
+    {
+      "source": "cook",
+      "output": "斥"
+    },
+    {
+      "source": "cool",
+      "output": "欣"
+    },
+    {
+      "source": "copper",
+      "output": "证"
+    },
+    {
+      "source": "copy",
+      "output": "卯"
+    },
+    {
+      "source": "coral",
+      "output": "四"
+    },
+    {
+      "source": "core",
+      "output": "今"
+    },
+    {
+      "source": "corn",
+      "output": "彼"
+    },
+    {
+      "source": "correct",
+      "output": "饶"
+    },
+    {
+      "source": "cost",
+      "output": "老"
+    },
+    {
+      "source": "cotton",
+      "output": "夹"
+    },
+    {
+      "source": "couch",
+      "output": "韭"
+    },
+    {
+      "source": "country",
+      "output": "浏"
+    },
+    {
+      "source": "couple",
+      "output": "闻"
+    },
+    {
+      "source": "course",
+      "output": "舟"
+    },
+    {
+      "source": "cousin",
+      "output": "类"
+    },
+    {
+      "source": "cover",
+      "output": "宅"
+    },
+    {
+      "source": "coyote",
+      "output": "兴"
+    },
+    {
+      "source": "crack",
+      "output": "束"
+    },
+    {
+      "source": "cradle",
+      "output": "环"
+    },
+    {
+      "source": "craft",
+      "output": "沽"
+    },
+    {
+      "source": "cram",
+      "output": "帐"
+    },
+    {
+      "source": "crane",
+      "output": "岛"
+    },
+    {
+      "source": "crash",
+      "output": "劳"
+    },
+    {
+      "source": "crater",
+      "output": "宣"
+    },
+    {
+      "source": "crawl",
+      "output": "尧"
+    },
+    {
+      "source": "crazy",
+      "output": "亮"
+    },
+    {
+      "source": "cream",
+      "output": "过"
+    },
+    {
+      "source": "credit",
+      "output": "退"
+    },
+    {
+      "source": "creek",
+      "output": "一"
+    },
+    {
+      "source": "crew",
+      "output": "沉"
+    },
+    {
+      "source": "cricket",
+      "output": "汝"
+    },
+    {
+      "source": "crime",
+      "output": "树"
+    },
+    {
+      "source": "crisp",
+      "output": "茬"
+    },
+    {
+      "source": "critic",
+      "output": "昧"
+    },
+    {
+      "source": "crop",
+      "output": "违"
+    },
+    {
+      "source": "cross",
+      "output": "伸"
+    },
+    {
+      "source": "crouch",
+      "output": "贷"
+    },
+    {
+      "source": "crowd",
+      "output": "绚"
+    },
+    {
+      "source": "crucial",
+      "output": "弗"
+    },
+    {
+      "source": "cruel",
+      "output": "驶"
+    },
+    {
+      "source": "cruise",
+      "output": "倾"
+    },
+    {
+      "source": "crumble",
+      "output": "抛"
+    },
+    {
+      "source": "crunch",
+      "output": "畏"
+    },
+    {
+      "source": "crush",
+      "output": "闪"
+    },
+    {
+      "source": "cry",
+      "output": "郭"
+    },
+    {
+      "source": "crystal",
+      "output": "屹"
+    },
+    {
+      "source": "cube",
+      "output": "永"
+    },
+    {
+      "source": "culture",
+      "output": "宛"
+    },
+    {
+      "source": "cup",
+      "output": "籽"
+    },
+    {
+      "source": "cupboard",
+      "output": "纹"
+    },
+    {
+      "source": "curious",
+      "output": "忿"
+    },
+    {
+      "source": "current",
+      "output": "唁"
+    },
+    {
+      "source": "curtain",
+      "output": "电"
+    },
+    {
+      "source": "curve",
+      "output": "赂"
+    },
+    {
+      "source": "cushion",
+      "output": "杰"
+    },
+    {
+      "source": "custom",
+      "output": "驮"
+    },
+    {
+      "source": "cute",
+      "output": "低"
+    },
+    {
+      "source": "cycle",
+      "output": "时"
+    },
+    {
+      "source": "dad",
+      "output": "化"
+    },
+    {
+      "source": "damage",
+      "output": "耕"
+    },
+    {
+      "source": "damp",
+      "output": "泵"
+    },
+    {
+      "source": "dance",
+      "output": "壬"
+    },
+    {
+      "source": "danger",
+      "output": "哉"
+    },
+    {
+      "source": "daring",
+      "output": "伴"
+    },
+    {
+      "source": "dash",
+      "output": "鸟"
+    },
+    {
+      "source": "daughter",
+      "output": "坡"
+    },
+    {
+      "source": "dawn",
+      "output": "升"
+    },
+    {
+      "source": "day",
+      "output": "桃"
+    },
+    {
+      "source": "deal",
+      "output": "园"
+    },
+    {
+      "source": "debate",
+      "output": "政"
+    },
+    {
+      "source": "debris",
+      "output": "天"
+    },
+    {
+      "source": "decade",
+      "output": "顿"
+    },
+    {
+      "source": "december",
+      "output": "恍"
+    },
+    {
+      "source": "decide",
+      "output": "陈"
+    },
+    {
+      "source": "decline",
+      "output": "荆"
+    },
+    {
+      "source": "decorate",
+      "output": "抵"
+    },
+    {
+      "source": "decrease",
+      "output": "疗"
+    },
+    {
+      "source": "deer",
+      "output": "诵"
+    },
+    {
+      "source": "defense",
+      "output": "脉"
+    },
+    {
+      "source": "define",
+      "output": "钻"
+    },
+    {
+      "source": "defy",
+      "output": "拇"
+    },
+    {
+      "source": "degree",
+      "output": "尚"
+    },
+    {
+      "source": "delay",
+      "output": "费"
+    },
+    {
+      "source": "deliver",
+      "output": "哑"
+    },
+    {
+      "source": "demand",
+      "output": "叹"
+    },
+    {
+      "source": "demise",
+      "output": "抒"
+    },
+    {
+      "source": "denial",
+      "output": "运"
+    },
+    {
+      "source": "dentist",
+      "output": "肿"
+    },
+    {
+      "source": "deny",
+      "output": "会"
+    },
+    {
+      "source": "depart",
+      "output": "必"
+    },
+    {
+      "source": "depend",
+      "output": "饮"
+    },
+    {
+      "source": "deposit",
+      "output": "芹"
+    },
+    {
+      "source": "depth",
+      "output": "层"
+    },
+    {
+      "source": "deputy",
+      "output": "驴"
+    },
+    {
+      "source": "derive",
+      "output": "矾"
+    },
+    {
+      "source": "describe",
+      "output": "莱"
+    },
+    {
+      "source": "desert",
+      "output": "围"
+    },
+    {
+      "source": "design",
+      "output": "抠"
+    },
+    {
+      "source": "desk",
+      "output": "工"
+    },
+    {
+      "source": "despair",
+      "output": "鸯"
+    },
+    {
+      "source": "destroy",
+      "output": "刷"
+    },
+    {
+      "source": "detail",
+      "output": "担"
+    },
+    {
+      "source": "detect",
+      "output": "挤"
+    },
+    {
+      "source": "develop",
+      "output": "品"
+    },
+    {
+      "source": "device",
+      "output": "屯"
+    },
+    {
+      "source": "devote",
+      "output": "较"
+    },
+    {
+      "source": "diagram",
+      "output": "价"
+    },
+    {
+      "source": "dial",
+      "output": "名"
+    },
+    {
+      "source": "diamond",
+      "output": "场"
+    },
+    {
+      "source": "diary",
+      "output": "如"
+    },
+    {
+      "source": "dice",
+      "output": "标"
+    },
+    {
+      "source": "diesel",
+      "output": "评"
+    },
+    {
+      "source": "diet",
+      "output": "凹"
+    },
+    {
+      "source": "differ",
+      "output": "判"
+    },
+    {
+      "source": "digital",
+      "output": "乍"
+    },
+    {
+      "source": "dignity",
+      "output": "叩"
+    },
+    {
+      "source": "dilemma",
+      "output": "汗"
+    },
+    {
+      "source": "dinner",
+      "output": "阀"
+    },
+    {
+      "source": "dinosaur",
+      "output": "侍"
+    },
+    {
+      "source": "direct",
+      "output": "灿"
+    },
+    {
+      "source": "dirt",
+      "output": "拱"
+    },
+    {
+      "source": "disagree",
+      "output": "初"
+    },
+    {
+      "source": "discover",
+      "output": "例"
+    },
+    {
+      "source": "disease",
+      "output": "丸"
+    },
+    {
+      "source": "dish",
+      "output": "坤"
+    },
+    {
+      "source": "dismiss",
+      "output": "佛"
+    },
+    {
+      "source": "disorder",
+      "output": "岖"
+    },
+    {
+      "source": "display",
+      "output": "烁"
+    },
+    {
+      "source": "distance",
+      "output": "赁"
+    },
+    {
+      "source": "divert",
+      "output": "呕"
+    },
+    {
+      "source": "divide",
+      "output": "皂"
+    },
+    {
+      "source": "divorce",
+      "output": "狱"
+    },
+    {
+      "source": "dizzy",
+      "output": "肮"
+    },
+    {
+      "source": "doctor",
+      "output": "忠"
+    },
+    {
+      "source": "document",
+      "output": "否"
+    },
+    {
+      "source": "dog",
+      "output": "孕"
+    },
+    {
+      "source": "doll",
+      "output": "味"
+    },
+    {
+      "source": "dolphin",
+      "output": "晕"
+    },
+    {
+      "source": "domain",
+      "output": "则"
+    },
+    {
+      "source": "donate",
+      "output": "轧"
+    },
+    {
+      "source": "donkey",
+      "output": "辽"
+    },
+    {
+      "source": "donor",
+      "output": "观"
+    },
+    {
+      "source": "door",
+      "output": "私"
+    },
+    {
+      "source": "dose",
+      "output": "手"
+    },
+    {
+      "source": "double",
+      "output": "说"
+    },
+    {
+      "source": "dove",
+      "output": "般"
+    },
+    {
+      "source": "draft",
+      "output": "忍"
+    },
+    {
+      "source": "dragon",
+      "output": "弃"
+    },
+    {
+      "source": "drama",
+      "output": "耽"
+    },
+    {
+      "source": "drastic",
+      "output": "店"
+    },
+    {
+      "source": "draw",
+      "output": "梆"
+    },
+    {
+      "source": "dream",
+      "output": "坦"
+    },
+    {
+      "source": "dress",
+      "output": "盐"
+    },
+    {
+      "source": "drift",
+      "output": "争"
+    },
+    {
+      "source": "drill",
+      "output": "扩"
+    },
+    {
+      "source": "drink",
+      "output": "娇"
+    },
+    {
+      "source": "drip",
+      "output": "毡"
+    },
+    {
+      "source": "drive",
+      "output": "线"
+    },
+    {
+      "source": "drop",
+      "output": "阿"
+    },
+    {
+      "source": "drum",
+      "output": "伺"
+    },
+    {
+      "source": "dry",
+      "output": "席"
+    },
+    {
+      "source": "duck",
+      "output": "咄"
+    },
+    {
+      "source": "dumb",
+      "output": "休"
+    },
+    {
+      "source": "dune",
+      "output": "柬"
+    },
+    {
+      "source": "during",
+      "output": "沐"
+    },
+    {
+      "source": "dust",
+      "output": "驻"
+    },
+    {
+      "source": "dutch",
+      "output": "陕"
+    },
+    {
+      "source": "duty",
+      "output": "枝"
+    },
+    {
+      "source": "dwarf",
+      "output": "丫"
+    },
+    {
+      "source": "dynamic",
+      "output": "乳"
+    },
+    {
+      "source": "eager",
+      "output": "哩"
+    },
+    {
+      "source": "eagle",
+      "output": "斗"
+    },
+    {
+      "source": "early",
+      "output": "台"
+    },
+    {
+      "source": "earn",
+      "output": "缸"
+    },
+    {
+      "source": "earth",
+      "output": "拽"
+    },
+    {
+      "source": "easily",
+      "output": "奋"
+    },
+    {
+      "source": "east",
+      "output": "芬"
+    },
+    {
+      "source": "easy",
+      "output": "钩"
+    },
+    {
+      "source": "echo",
+      "output": "庐"
+    },
+    {
+      "source": "ecology",
+      "output": "困"
+    },
+    {
+      "source": "economy",
+      "output": "郁"
+    },
+    {
+      "source": "edge",
+      "output": "仇"
+    },
+    {
+      "source": "edit",
+      "output": "考"
+    },
+    {
+      "source": "educate",
+      "output": "狮"
+    },
+    {
+      "source": "effort",
+      "output": "饲"
+    },
+    {
+      "source": "egg",
+      "output": "仲"
+    },
+    {
+      "source": "eight",
+      "output": "囤"
+    },
+    {
+      "source": "either",
+      "output": "圣"
+    },
+    {
+      "source": "elbow",
+      "output": "互"
+    },
+    {
+      "source": "elder",
+      "output": "盾"
+    },
+    {
+      "source": "electric",
+      "output": "昨"
+    },
+    {
+      "source": "elegant",
+      "output": "刃"
+    },
+    {
+      "source": "element",
+      "output": "吐"
+    },
+    {
+      "source": "elephant",
+      "output": "厂"
+    },
+    {
+      "source": "elevator",
+      "output": "匹"
+    },
+    {
+      "source": "elite",
+      "output": "先"
+    },
+    {
+      "source": "else",
+      "output": "刊"
+    },
+    {
+      "source": "embark",
+      "output": "少"
+    },
+    {
+      "source": "embody",
+      "output": "泳"
+    },
+    {
+      "source": "embrace",
+      "output": "牲"
+    },
+    {
+      "source": "emerge",
+      "output": "现"
+    },
+    {
+      "source": "emotion",
+      "output": "广"
+    },
+    {
+      "source": "employ",
+      "output": "怒"
+    },
+    {
+      "source": "empower",
+      "output": "邑"
+    },
+    {
+      "source": "empty",
+      "output": "挠"
+    },
+    {
+      "source": "enable",
+      "output": "素"
+    },
+    {
+      "source": "enact",
+      "output": "改"
+    },
+    {
+      "source": "end",
+      "output": "芒"
+    },
+    {
+      "source": "endless",
+      "output": "叼"
+    },
+    {
+      "source": "endorse",
+      "output": "拢"
+    },
+    {
+      "source": "enemy",
+      "output": "刻"
+    },
+    {
+      "source": "energy",
+      "output": "砖"
+    },
+    {
+      "source": "enforce",
+      "output": "怪"
+    },
+    {
+      "source": "engage",
+      "output": "彤"
+    },
+    {
+      "source": "engine",
+      "output": "柱"
+    },
+    {
+      "source": "enhance",
+      "output": "耐"
+    },
+    {
+      "source": "enjoy",
+      "output": "捐"
+    },
+    {
+      "source": "enlist",
+      "output": "汛"
+    },
+    {
+      "source": "enough",
+      "output": "肃"
+    },
+    {
+      "source": "enrich",
+      "output": "都"
+    },
+    {
+      "source": "enroll",
+      "output": "录"
+    },
+    {
+      "source": "ensure",
+      "output": "帝"
+    },
+    {
+      "source": "enter",
+      "output": "血"
+    },
+    {
+      "source": "entire",
+      "output": "绞"
+    },
+    {
+      "source": "entry",
+      "output": "养"
+    },
+    {
+      "source": "envelope",
+      "output": "艾"
+    },
+    {
+      "source": "episode",
+      "output": "斋"
+    },
+    {
+      "source": "equal",
+      "output": "曰"
+    },
+    {
+      "source": "equip",
+      "output": "若"
+    },
+    {
+      "source": "era",
+      "output": "凶"
+    },
+    {
+      "source": "erase",
+      "output": "圾"
+    },
+    {
+      "source": "erode",
+      "output": "氧"
+    },
+    {
+      "source": "erosion",
+      "output": "昂"
+    },
+    {
+      "source": "error",
+      "output": "沁"
+    },
+    {
+      "source": "erupt",
+      "output": "拥"
+    },
+    {
+      "source": "escape",
+      "output": "犬"
+    },
+    {
+      "source": "essay",
+      "output": "君"
+    },
+    {
+      "source": "essence",
+      "output": "复"
+    },
+    {
+      "source": "estate",
+      "output": "色"
+    },
+    {
+      "source": "eternal",
+      "output": "舰"
+    },
+    {
+      "source": "ethics",
+      "output": "爪"
+    },
+    {
+      "source": "evidence",
+      "output": "弄"
+    },
+    {
+      "source": "evil",
+      "output": "织"
+    },
+    {
+      "source": "evoke",
+      "output": "虽"
+    },
+    {
+      "source": "evolve",
+      "output": "良"
+    },
+    {
+      "source": "exact",
+      "output": "扛"
+    },
+    {
+      "source": "example",
+      "output": "没"
+    },
+    {
+      "source": "excess",
+      "output": "此"
+    },
+    {
+      "source": "exchange",
+      "output": "恋"
+    },
+    {
+      "source": "excite",
+      "output": "周"
+    },
+    {
+      "source": "exclude",
+      "output": "厘"
+    },
+    {
+      "source": "excuse",
+      "output": "衍"
+    },
+    {
+      "source": "execute",
+      "output": "玲"
+    },
+    {
+      "source": "exercise",
+      "output": "世"
+    },
+    {
+      "source": "exhaust",
+      "output": "殴"
+    },
+    {
+      "source": "exhibit",
+      "output": "岭"
+    },
+    {
+      "source": "exile",
+      "output": "勺"
+    },
+    {
+      "source": "exist",
+      "output": "弥"
+    },
+    {
+      "source": "exit",
+      "output": "讶"
+    },
+    {
+      "source": "exotic",
+      "output": "东"
+    },
+    {
+      "source": "expand",
+      "output": "络"
+    },
+    {
+      "source": "expect",
+      "output": "胆"
+    },
+    {
+      "source": "expire",
+      "output": "蚊"
+    },
+    {
+      "source": "explain",
+      "output": "拷"
+    },
+    {
+      "source": "expose",
+      "output": "纯"
+    },
+    {
+      "source": "express",
+      "output": "参"
+    },
+    {
+      "source": "extend",
+      "output": "值"
+    },
+    {
+      "source": "extra",
+      "output": "捆"
+    },
+    {
+      "source": "eye",
+      "output": "庆"
+    },
+    {
+      "source": "eyebrow",
+      "output": "龟"
+    },
+    {
+      "source": "fabric",
+      "output": "突"
+    },
+    {
+      "source": "face",
+      "output": "卫"
+    },
+    {
+      "source": "faculty",
+      "output": "快"
+    },
+    {
+      "source": "fade",
+      "output": "卓"
+    },
+    {
+      "source": "faint",
+      "output": "背"
+    },
+    {
+      "source": "faith",
+      "output": "按"
+    },
+    {
+      "source": "fall",
+      "output": "挥"
+    },
+    {
+      "source": "false",
+      "output": "城"
+    },
+    {
+      "source": "fame",
+      "output": "弟"
+    },
+    {
+      "source": "family",
+      "output": "走"
+    },
+    {
+      "source": "famous",
+      "output": "框"
+    },
+    {
+      "source": "fan",
+      "output": "旦"
+    },
+    {
+      "source": "fancy",
+      "output": "礼"
+    },
+    {
+      "source": "fantasy",
+      "output": "伯"
+    },
+    {
+      "source": "farm",
+      "output": "候"
+    },
+    {
+      "source": "fashion",
+      "output": "扒"
+    },
+    {
+      "source": "fat",
+      "output": "软"
+    },
+    {
+      "source": "fatal",
+      "output": "栗"
+    },
+    {
+      "source": "father",
+      "output": "巩"
+    },
+    {
+      "source": "fatigue",
+      "output": "些"
+    },
+    {
+      "source": "fault",
+      "output": "叔"
+    },
+    {
+      "source": "favorite",
+      "output": "欧"
+    },
+    {
+      "source": "feature",
+      "output": "轨"
+    },
+    {
+      "source": "february",
+      "output": "杉"
+    },
+    {
+      "source": "federal",
+      "output": "造"
+    },
+    {
+      "source": "fee",
+      "output": "秉"
+    },
+    {
+      "source": "feed",
+      "output": "保"
+    },
+    {
+      "source": "feel",
+      "output": "奸"
+    },
+    {
+      "source": "female",
+      "output": "乡"
+    },
+    {
+      "source": "fence",
+      "output": "爱"
+    },
+    {
+      "source": "festival",
+      "output": "但"
+    },
+    {
+      "source": "fetch",
+      "output": "杀"
+    },
+    {
+      "source": "fever",
+      "output": "科"
+    },
+    {
+      "source": "few",
+      "output": "速"
+    },
+    {
+      "source": "fiber",
+      "output": "卒"
+    },
+    {
+      "source": "fiction",
+      "output": "柏"
+    },
+    {
+      "source": "field",
+      "output": "招"
+    },
+    {
+      "source": "figure",
+      "output": "宋"
+    },
+    {
+      "source": "file",
+      "output": "李"
+    },
+    {
+      "source": "film",
+      "output": "钝"
+    },
+    {
+      "source": "filter",
+      "output": "任"
+    },
+    {
+      "source": "final",
+      "output": "旨"
+    },
+    {
+      "source": "find",
+      "output": "监"
+    },
+    {
+      "source": "fine",
+      "output": "灰"
+    },
+    {
+      "source": "finger",
+      "output": "总"
+    },
+    {
+      "source": "finish",
+      "output": "杜"
+    },
+    {
+      "source": "fire",
+      "output": "好"
+    },
+    {
+      "source": "firm",
+      "output": "泰"
+    },
+    {
+      "source": "first",
+      "output": "高"
+    },
+    {
+      "source": "fiscal",
+      "output": "拄"
+    },
+    {
+      "source": "fish",
+      "output": "畅"
+    },
+    {
+      "source": "fit",
+      "output": "诞"
+    },
+    {
+      "source": "fitness",
+      "output": "尾"
+    },
+    {
+      "source": "fix",
+      "output": "旷"
+    },
+    {
+      "source": "flag",
+      "output": "诡"
+    },
+    {
+      "source": "flame",
+      "output": "莫"
+    },
+    {
+      "source": "flash",
+      "output": "义"
+    },
+    {
+      "source": "flat",
+      "output": "见"
+    },
+    {
+      "source": "flavor",
+      "output": "皮"
+    },
+    {
+      "source": "flee",
+      "output": "殊"
+    },
+    {
+      "source": "flight",
+      "output": "盯"
+    },
+    {
+      "source": "flip",
+      "output": "换"
+    },
+    {
+      "source": "float",
+      "output": "鸡"
+    },
+    {
+      "source": "flock",
+      "output": "扁"
+    },
+    {
+      "source": "floor",
+      "output": "妇"
+    },
+    {
+      "source": "flower",
+      "output": "胚"
+    },
+    {
+      "source": "fluid",
+      "output": "染"
+    },
+    {
+      "source": "flush",
+      "output": "英"
+    },
+    {
+      "source": "fly",
+      "output": "拙"
+    },
+    {
+      "source": "foam",
+      "output": "栽"
+    },
+    {
+      "source": "focus",
+      "output": "武"
+    },
+    {
+      "source": "fog",
+      "output": "戎"
+    },
+    {
+      "source": "foil",
+      "output": "俄"
+    },
+    {
+      "source": "fold",
+      "output": "胶"
+    },
+    {
+      "source": "follow",
+      "output": "公"
+    },
+    {
+      "source": "food",
+      "output": "字"
+    },
+    {
+      "source": "foot",
+      "output": "隶"
+    },
+    {
+      "source": "force",
+      "output": "茧"
+    },
+    {
+      "source": "forest",
+      "output": "应"
+    },
+    {
+      "source": "forget",
+      "output": "扼"
+    },
+    {
+      "source": "fork",
+      "output": "站"
+    },
+    {
+      "source": "fortune",
+      "output": "配"
+    },
+    {
+      "source": "forum",
+      "output": "托"
+    },
+    {
+      "source": "forward",
+      "output": "吸"
+    },
+    {
+      "source": "fossil",
+      "output": "的"
+    },
+    {
+      "source": "foster",
+      "output": "实"
+    },
+    {
+      "source": "found",
+      "output": "给"
+    },
+    {
+      "source": "fox",
+      "output": "捌"
+    },
+    {
+      "source": "fragile",
+      "output": "册"
+    },
+    {
+      "source": "frame",
+      "output": "以"
+    },
+    {
+      "source": "frequent",
+      "output": "状"
+    },
+    {
+      "source": "fresh",
+      "output": "借"
+    },
+    {
+      "source": "friend",
+      "output": "振"
+    },
+    {
+      "source": "fringe",
+      "output": "胜"
+    },
+    {
+      "source": "frog",
+      "output": "产"
+    },
+    {
+      "source": "front",
+      "output": "脂"
+    },
+    {
+      "source": "frost",
+      "output": "诬"
+    },
+    {
+      "source": "frown",
+      "output": "钟"
+    },
+    {
+      "source": "frozen",
+      "output": "骂"
+    },
+    {
+      "source": "fruit",
+      "output": "田"
+    },
+    {
+      "source": "fuel",
+      "output": "脐"
+    },
+    {
+      "source": "fun",
+      "output": "合"
+    },
+    {
+      "source": "funny",
+      "output": "炮"
+    },
+    {
+      "source": "furnace",
+      "output": "贤"
+    },
+    {
+      "source": "fury",
+      "output": "赶"
+    },
+    {
+      "source": "future",
+      "output": "抡"
+    },
+    {
+      "source": "gadget",
+      "output": "砰"
+    },
+    {
+      "source": "gain",
+      "output": "尬"
+    },
+    {
+      "source": "galaxy",
+      "output": "眉"
+    },
+    {
+      "source": "gallery",
+      "output": "佐"
+    },
+    {
+      "source": "game",
+      "output": "胡"
+    },
+    {
+      "source": "gap",
+      "output": "狼"
+    },
+    {
+      "source": "garage",
+      "output": "汤"
+    },
+    {
+      "source": "garbage",
+      "output": "虹"
+    },
+    {
+      "source": "garden",
+      "output": "捎"
+    },
+    {
+      "source": "garlic",
+      "output": "妥"
+    },
+    {
+      "source": "garment",
+      "output": "并"
+    },
+    {
+      "source": "gas",
+      "output": "豆"
+    },
+    {
+      "source": "gasp",
+      "output": "荔"
+    },
+    {
+      "source": "gate",
+      "output": "丐"
+    },
+    {
+      "source": "gather",
+      "output": "勃"
+    },
+    {
+      "source": "gauge",
+      "output": "门"
+    },
+    {
+      "source": "gaze",
+      "output": "寺"
+    },
+    {
+      "source": "general",
+      "output": "捏"
+    },
+    {
+      "source": "genius",
+      "output": "胖"
+    },
+    {
+      "source": "genre",
+      "output": "固"
+    },
+    {
+      "source": "gentle",
+      "output": "肝"
+    },
+    {
+      "source": "genuine",
+      "output": "校"
+    },
+    {
+      "source": "gesture",
+      "output": "剑"
+    },
+    {
+      "source": "ghost",
+      "output": "戊"
+    },
+    {
+      "source": "giant",
+      "output": "尸"
+    },
+    {
+      "source": "gift",
+      "output": "爬"
+    },
+    {
+      "source": "giggle",
+      "output": "羽"
+    },
+    {
+      "source": "ginger",
+      "output": "匣"
+    },
+    {
+      "source": "giraffe",
+      "output": "积"
+    },
+    {
+      "source": "girl",
+      "output": "闷"
+    },
+    {
+      "source": "give",
+      "output": "狐"
+    },
+    {
+      "source": "glad",
+      "output": "竹"
+    },
+    {
+      "source": "glance",
+      "output": "险"
+    },
+    {
+      "source": "glare",
+      "output": "供"
+    },
+    {
+      "source": "glass",
+      "output": "贝"
+    },
+    {
+      "source": "glide",
+      "output": "服"
+    },
+    {
+      "source": "glimpse",
+      "output": "迫"
+    },
+    {
+      "source": "globe",
+      "output": "限"
+    },
+    {
+      "source": "gloom",
+      "output": "豹"
+    },
+    {
+      "source": "glory",
+      "output": "甫"
+    },
+    {
+      "source": "glove",
+      "output": "耍"
+    },
+    {
+      "source": "glow",
+      "output": "贫"
+    },
+    {
+      "source": "glue",
+      "output": "制"
+    },
+    {
+      "source": "goat",
+      "output": "汇"
+    },
+    {
+      "source": "goddess",
+      "output": "佣"
+    },
+    {
+      "source": "gold",
+      "output": "式"
+    },
+    {
+      "source": "good",
+      "output": "浊"
+    },
+    {
+      "source": "goose",
+      "output": "忽"
+    },
+    {
+      "source": "gorilla",
+      "output": "柠"
+    },
+    {
+      "source": "gospel",
+      "output": "弦"
+    },
+    {
+      "source": "gossip",
+      "output": "雨"
+    },
+    {
+      "source": "govern",
+      "output": "干"
+    },
+    {
+      "source": "gown",
+      "output": "抬"
+    },
+    {
+      "source": "grab",
+      "output": "寿"
+    },
+    {
+      "source": "grace",
+      "output": "即"
+    },
+    {
+      "source": "grain",
+      "output": "饰"
+    },
+    {
+      "source": "grant",
+      "output": "术"
+    },
+    {
+      "source": "grape",
+      "output": "员"
+    },
+    {
+      "source": "grass",
+      "output": "具"
+    },
+    {
+      "source": "gravity",
+      "output": "枉"
+    },
+    {
+      "source": "great",
+      "output": "细"
+    },
+    {
+      "source": "green",
+      "output": "州"
+    },
+    {
+      "source": "grid",
+      "output": "叫"
+    },
+    {
+      "source": "grief",
+      "output": "哺"
+    },
+    {
+      "source": "grit",
+      "output": "多"
+    },
+    {
+      "source": "grocery",
+      "output": "姥"
+    },
+    {
+      "source": "group",
+      "output": "攻"
+    },
+    {
+      "source": "grow",
+      "output": "念"
+    },
+    {
+      "source": "grunt",
+      "output": "垃"
+    },
+    {
+      "source": "guard",
+      "output": "布"
+    },
+    {
+      "source": "guess",
+      "output": "物"
+    },
+    {
+      "source": "guide",
+      "output": "妮"
+    },
+    {
+      "source": "guilt",
+      "output": "咽"
+    },
+    {
+      "source": "guitar",
+      "output": "铁"
+    },
+    {
+      "source": "gun",
+      "output": "所"
+    },
+    {
+      "source": "gym",
+      "output": "床"
+    },
+    {
+      "source": "habit",
+      "output": "宫"
+    },
+    {
+      "source": "hair",
+      "output": "陨"
+    },
+    {
+      "source": "half",
+      "output": "坚"
+    },
+    {
+      "source": "hammer",
+      "output": "岂"
+    },
+    {
+      "source": "hamster",
+      "output": "技"
+    },
+    {
+      "source": "hand",
+      "output": "帕"
+    },
+    {
+      "source": "happy",
+      "output": "志"
+    },
+    {
+      "source": "harbor",
+      "output": "讨"
+    },
+    {
+      "source": "hard",
+      "output": "赵"
+    },
+    {
+      "source": "harsh",
+      "output": "在"
+    },
+    {
+      "source": "harvest",
+      "output": "廷"
+    },
+    {
+      "source": "hat",
+      "output": "战"
+    },
+    {
+      "source": "have",
+      "output": "侠"
+    },
+    {
+      "source": "hawk",
+      "output": "屏"
+    },
+    {
+      "source": "hazard",
+      "output": "定"
+    },
+    {
+      "source": "head",
+      "output": "乖"
+    },
+    {
+      "source": "health",
+      "output": "钦"
+    },
+    {
+      "source": "heart",
+      "output": "某"
+    },
+    {
+      "source": "heavy",
+      "output": "桐"
+    },
+    {
+      "source": "hedgehog",
+      "output": "莽"
+    },
+    {
+      "source": "height",
+      "output": "败"
+    },
+    {
+      "source": "hello",
+      "output": "真"
+    },
+    {
+      "source": "helmet",
+      "output": "夭"
+    },
+    {
+      "source": "help",
+      "output": "由"
+    },
+    {
+      "source": "hen",
+      "output": "氢"
+    },
+    {
+      "source": "hero",
+      "output": "弛"
+    },
+    {
+      "source": "hidden",
+      "output": "珊"
+    },
+    {
+      "source": "high",
+      "output": "钠"
+    },
+    {
+      "source": "hill",
+      "output": "拆"
+    },
+    {
+      "source": "hint",
+      "output": "命"
+    },
+    {
+      "source": "hip",
+      "output": "玉"
+    },
+    {
+      "source": "hire",
+      "output": "索"
+    },
+    {
+      "source": "history",
+      "output": "杂"
+    },
+    {
+      "source": "hobby",
+      "output": "仅"
+    },
+    {
+      "source": "hockey",
+      "output": "贸"
+    },
+    {
+      "source": "hold",
+      "output": "码"
+    },
+    {
+      "source": "hole",
+      "output": "三"
+    },
+    {
+      "source": "holiday",
+      "output": "圃"
+    },
+    {
+      "source": "hollow",
+      "output": "吆"
+    },
+    {
+      "source": "home",
+      "output": "角"
+    },
+    {
+      "source": "honey",
+      "output": "恤"
+    },
+    {
+      "source": "hood",
+      "output": "贪"
+    },
+    {
+      "source": "hope",
+      "output": "讯"
+    },
+    {
+      "source": "horn",
+      "output": "么"
+    },
+    {
+      "source": "horror",
+      "output": "王"
+    },
+    {
+      "source": "horse",
+      "output": "幽"
+    },
+    {
+      "source": "hospital",
+      "output": "车"
+    },
+    {
+      "source": "host",
+      "output": "扣"
+    },
+    {
+      "source": "hotel",
+      "output": "晋"
+    },
+    {
+      "source": "hour",
+      "output": "咐"
+    },
+    {
+      "source": "hover",
+      "output": "笑"
+    },
+    {
+      "source": "hub",
+      "output": "抗"
+    },
+    {
+      "source": "huge",
+      "output": "辱"
+    },
+    {
+      "source": "human",
+      "output": "冻"
+    },
+    {
+      "source": "humble",
+      "output": "折"
+    },
+    {
+      "source": "humor",
+      "output": "胃"
+    },
+    {
+      "source": "hundred",
+      "output": "导"
+    },
+    {
+      "source": "hungry",
+      "output": "扰"
+    },
+    {
+      "source": "hunt",
+      "output": "辰"
+    },
+    {
+      "source": "hurdle",
+      "output": "均"
+    },
+    {
+      "source": "hurry",
+      "output": "洒"
+    },
+    {
+      "source": "hurt",
+      "output": "觉"
+    },
+    {
+      "source": "husband",
+      "output": "圆"
+    },
+    {
+      "source": "hybrid",
+      "output": "完"
+    },
+    {
+      "source": "ice",
+      "output": "弓"
+    },
+    {
+      "source": "icon",
+      "output": "贞"
+    },
+    {
+      "source": "idea",
+      "output": "石"
+    },
+    {
+      "source": "identify",
+      "output": "窃"
+    },
+    {
+      "source": "idle",
+      "output": "刮"
+    },
+    {
+      "source": "ignore",
+      "output": "专"
+    },
+    {
+      "source": "ill",
+      "output": "灶"
+    },
+    {
+      "source": "illegal",
+      "output": "非"
+    },
+    {
+      "source": "illness",
+      "output": "帅"
+    },
+    {
+      "source": "image",
+      "output": "舌"
+    },
+    {
+      "source": "imitate",
+      "output": "爸"
+    },
+    {
+      "source": "immense",
+      "output": "息"
+    },
+    {
+      "source": "immune",
+      "output": "故"
+    },
+    {
+      "source": "impact",
+      "output": "沫"
+    },
+    {
+      "source": "impose",
+      "output": "宝"
+    },
+    {
+      "source": "improve",
+      "output": "娜"
+    },
+    {
+      "source": "impulse",
+      "output": "泽"
+    },
+    {
+      "source": "inch",
+      "output": "尝"
+    },
+    {
+      "source": "include",
+      "output": "刀"
+    },
+    {
+      "source": "income",
+      "output": "求"
+    },
+    {
+      "source": "increase",
+      "output": "峦"
+    },
+    {
+      "source": "index",
+      "output": "泌"
+    },
+    {
+      "source": "indicate",
+      "output": "负"
+    },
+    {
+      "source": "indoor",
+      "output": "饥"
+    },
+    {
+      "source": "industry",
+      "output": "讹"
+    },
+    {
+      "source": "infant",
+      "output": "苍"
+    },
+    {
+      "source": "inflict",
+      "output": "肾"
+    },
+    {
+      "source": "inform",
+      "output": "竞"
+    },
+    {
+      "source": "inhale",
+      "output": "相"
+    },
+    {
+      "source": "inherit",
+      "output": "方"
+    },
+    {
+      "source": "initial",
+      "output": "获"
+    },
+    {
+      "source": "inject",
+      "output": "汹"
+    },
+    {
+      "source": "injury",
+      "output": "开"
+    },
+    {
+      "source": "inmate",
+      "output": "鸥"
+    },
+    {
+      "source": "inner",
+      "output": "帘"
+    },
+    {
+      "source": "innocent",
+      "output": "余"
+    },
+    {
+      "source": "input",
+      "output": "吓"
+    },
+    {
+      "source": "inquiry",
+      "output": "怯"
+    },
+    {
+      "source": "insane",
+      "output": "光"
+    },
+    {
+      "source": "insect",
+      "output": "咕"
+    },
+    {
+      "source": "inside",
+      "output": "学"
+    },
+    {
+      "source": "inspire",
+      "output": "顶"
+    },
+    {
+      "source": "install",
+      "output": "亿"
+    },
+    {
+      "source": "intact",
+      "output": "垢"
+    },
+    {
+      "source": "interest",
+      "output": "勾"
+    },
+    {
+      "source": "into",
+      "output": "钳"
+    },
+    {
+      "source": "invest",
+      "output": "垄"
+    },
+    {
+      "source": "invite",
+      "output": "左"
+    },
+    {
+      "source": "involve",
+      "output": "免"
+    },
+    {
+      "source": "iron",
+      "output": "区"
+    },
+    {
+      "source": "island",
+      "output": "冷"
+    },
+    {
+      "source": "isolate",
+      "output": "南"
+    },
+    {
+      "source": "issue",
+      "output": "瓜"
+    },
+    {
+      "source": "item",
+      "output": "袁"
+    },
+    {
+      "source": "ivory",
+      "output": "绅"
+    },
+    {
+      "source": "jacket",
+      "output": "匠"
+    },
+    {
+      "source": "jaguar",
+      "output": "市"
+    },
+    {
+      "source": "jar",
+      "output": "伊"
+    },
+    {
+      "source": "jazz",
+      "output": "挎"
+    },
+    {
+      "source": "jealous",
+      "output": "执"
+    },
+    {
+      "source": "jeans",
+      "output": "疯"
+    },
+    {
+      "source": "jelly",
+      "output": "汉"
+    },
+    {
+      "source": "jewel",
+      "output": "抽"
+    },
+    {
+      "source": "job",
+      "output": "莲"
+    },
+    {
+      "source": "join",
+      "output": "迷"
+    },
+    {
+      "source": "joke",
+      "output": "询"
+    },
+    {
+      "source": "journey",
+      "output": "取"
+    },
+    {
+      "source": "joy",
+      "output": "柜"
+    },
+    {
+      "source": "judge",
+      "output": "炕"
+    },
+    {
+      "source": "juice",
+      "output": "包"
+    },
+    {
+      "source": "jump",
+      "output": "诀"
+    },
+    {
+      "source": "jungle",
+      "output": "齿"
+    },
+    {
+      "source": "junior",
+      "output": "构"
+    },
+    {
+      "source": "junk",
+      "output": "空"
+    },
+    {
+      "source": "just",
+      "output": "段"
+    },
+    {
+      "source": "kangaroo",
+      "output": "诫"
+    },
+    {
+      "source": "keen",
+      "output": "训"
+    },
+    {
+      "source": "keep",
+      "output": "砂"
+    },
+    {
+      "source": "ketchup",
+      "output": "沈"
+    },
+    {
+      "source": "key",
+      "output": "芳"
+    },
+    {
+      "source": "kick",
+      "output": "钥"
+    },
+    {
+      "source": "kid",
+      "output": "柴"
+    },
+    {
+      "source": "kidney",
+      "output": "埃"
+    },
+    {
+      "source": "kind",
+      "output": "仍"
+    },
+    {
+      "source": "kingdom",
+      "output": "律"
+    },
+    {
+      "source": "kiss",
+      "output": "咙"
+    },
+    {
+      "source": "kit",
+      "output": "浓"
+    },
+    {
+      "source": "kitchen",
+      "output": "纸"
+    },
+    {
+      "source": "kite",
+      "output": "囱"
+    },
+    {
+      "source": "kitten",
+      "output": "详"
+    },
+    {
+      "source": "kiwi",
+      "output": "轴"
+    },
+    {
+      "source": "knee",
+      "output": "秆"
+    },
+    {
+      "source": "knife",
+      "output": "坛"
+    },
+    {
+      "source": "knock",
+      "output": "咸"
+    },
+    {
+      "source": "know",
+      "output": "俱"
+    },
+    {
+      "source": "lab",
+      "output": "洁"
+    },
+    {
+      "source": "label",
+      "output": "毛"
+    },
+    {
+      "source": "labor",
+      "output": "昭"
+    },
+    {
+      "source": "ladder",
+      "output": "祝"
+    },
+    {
+      "source": "lady",
+      "output": "告"
+    },
+    {
+      "source": "lake",
+      "output": "让"
+    },
+    {
+      "source": "lamp",
+      "output": "玖"
+    },
+    {
+      "source": "language",
+      "output": "呵"
+    },
+    {
+      "source": "laptop",
+      "output": "孝"
+    },
+    {
+      "source": "large",
+      "output": "风"
+    },
+    {
+      "source": "later",
+      "output": "用"
+    },
+    {
+      "source": "latin",
+      "output": "吨"
+    },
+    {
+      "source": "laugh",
+      "output": "序"
+    },
+    {
+      "source": "laundry",
+      "output": "贾"
+    },
+    {
+      "source": "lava",
+      "output": "放"
+    },
+    {
+      "source": "law",
+      "output": "卷"
+    },
+    {
+      "source": "lawn",
+      "output": "去"
+    },
+    {
+      "source": "lawsuit",
+      "output": "倒"
+    },
+    {
+      "source": "layer",
+      "output": "件"
+    },
+    {
+      "source": "lazy",
+      "output": "宙"
+    },
+    {
+      "source": "leader",
+      "output": "捍"
+    },
+    {
+      "source": "leaf",
+      "output": "斧"
+    },
+    {
+      "source": "learn",
+      "output": "刘"
+    },
+    {
+      "source": "leave",
+      "output": "六"
+    },
+    {
+      "source": "lecture",
+      "output": "疤"
+    },
+    {
+      "source": "left",
+      "output": "俊"
+    },
+    {
+      "source": "leg",
+      "output": "穴"
+    },
+    {
+      "source": "legal",
+      "output": "侮"
+    },
+    {
+      "source": "legend",
+      "output": "姑"
+    },
+    {
+      "source": "leisure",
+      "output": "穷"
+    },
+    {
+      "source": "lemon",
+      "output": "弯"
+    },
+    {
+      "source": "lend",
+      "output": "闽"
+    },
+    {
+      "source": "length",
+      "output": "丁"
+    },
+    {
+      "source": "lens",
+      "output": "扔"
+    },
+    {
+      "source": "leopard",
+      "output": "秋"
+    },
+    {
+      "source": "lesson",
+      "output": "孤"
+    },
+    {
+      "source": "letter",
+      "output": "怕"
+    },
+    {
+      "source": "level",
+      "output": "百"
+    },
+    {
+      "source": "liar",
+      "output": "出"
+    },
+    {
+      "source": "liberty",
+      "output": "洪"
+    },
+    {
+      "source": "library",
+      "output": "庇"
+    },
+    {
+      "source": "license",
+      "output": "殉"
+    },
+    {
+      "source": "life",
+      "output": "刹"
+    },
+    {
+      "source": "lift",
+      "output": "炭"
+    },
+    {
+      "source": "light",
+      "output": "壮"
+    },
+    {
+      "source": "like",
+      "output": "拐"
+    },
+    {
+      "source": "limb",
+      "output": "绊"
+    },
+    {
+      "source": "limit",
+      "output": "对"
+    },
+    {
+      "source": "link",
+      "output": "坏"
+    },
+    {
+      "source": "lion",
+      "output": "毙"
+    },
+    {
+      "source": "liquid",
+      "output": "将"
+    },
+    {
+      "source": "list",
+      "output": "及"
+    },
+    {
+      "source": "little",
+      "output": "依"
+    },
+    {
+      "source": "live",
+      "output": "鸭"
+    },
+    {
+      "source": "lizard",
+      "output": "泡"
+    },
+    {
+      "source": "load",
+      "output": "讳"
+    },
+    {
+      "source": "loan",
+      "output": "陋"
+    },
+    {
+      "source": "lobster",
+      "output": "交"
+    },
+    {
+      "source": "local",
+      "output": "原"
+    },
+    {
+      "source": "lock",
+      "output": "抹"
+    },
+    {
+      "source": "logic",
+      "output": "怖"
+    },
+    {
+      "source": "lonely",
+      "output": "系"
+    },
+    {
+      "source": "long",
+      "output": "疾"
+    },
+    {
+      "source": "loop",
+      "output": "栓"
+    },
+    {
+      "source": "lottery",
+      "output": "长"
+    },
+    {
+      "source": "loud",
+      "output": "吊"
+    },
+    {
+      "source": "lounge",
+      "output": "秦"
+    },
+    {
+      "source": "love",
+      "output": "认"
+    },
+    {
+      "source": "loyal",
+      "output": "疙"
+    },
+    {
+      "source": "lucky",
+      "output": "胀"
+    },
+    {
+      "source": "luggage",
+      "output": "发"
+    },
+    {
+      "source": "lumber",
+      "output": "忧"
+    },
+    {
+      "source": "lunar",
+      "output": "哨"
+    },
+    {
+      "source": "lunch",
+      "output": "肌"
+    },
+    {
+      "source": "luxury",
+      "output": "烂"
+    },
+    {
+      "source": "lyrics",
+      "output": "哇"
+    },
+    {
+      "source": "machine",
+      "output": "客"
+    },
+    {
+      "source": "mad",
+      "output": "奇"
+    },
+    {
+      "source": "magic",
+      "output": "面"
+    },
+    {
+      "source": "magnet",
+      "output": "耳"
+    },
+    {
+      "source": "maid",
+      "output": "举"
+    },
+    {
+      "source": "mail",
+      "output": "入"
+    },
+    {
+      "source": "main",
+      "output": "租"
+    },
+    {
+      "source": "major",
+      "output": "巾"
+    },
+    {
+      "source": "make",
+      "output": "译"
+    },
+    {
+      "source": "mammal",
+      "output": "苇"
+    },
+    {
+      "source": "man",
+      "output": "秒"
+    },
+    {
+      "source": "manage",
+      "output": "动"
+    },
+    {
+      "source": "mandate",
+      "output": "臼"
+    },
+    {
+      "source": "mango",
+      "output": "召"
+    },
+    {
+      "source": "mansion",
+      "output": "娃"
+    },
+    {
+      "source": "manual",
+      "output": "丹"
+    },
+    {
+      "source": "maple",
+      "output": "纠"
+    },
+    {
+      "source": "marble",
+      "output": "代"
+    },
+    {
+      "source": "march",
+      "output": "济"
+    },
+    {
+      "source": "margin",
+      "output": "至"
+    },
+    {
+      "source": "marine",
+      "output": "宇"
+    },
+    {
+      "source": "market",
+      "output": "航"
+    },
+    {
+      "source": "marriage",
+      "output": "哥"
+    },
+    {
+      "source": "mask",
+      "output": "信"
+    },
+    {
+      "source": "mass",
+      "output": "挪"
+    },
+    {
+      "source": "master",
+      "output": "连"
+    },
+    {
+      "source": "match",
+      "output": "仆"
+    },
+    {
+      "source": "material",
+      "output": "倘"
+    },
+    {
+      "source": "math",
+      "output": "沟"
+    },
+    {
+      "source": "matrix",
+      "output": "阳"
+    },
+    {
+      "source": "matter",
+      "output": "往"
+    },
+    {
+      "source": "maximum",
+      "output": "护"
+    },
+    {
+      "source": "maze",
+      "output": "试"
+    },
+    {
+      "source": "meadow",
+      "output": "柄"
+    },
+    {
+      "source": "mean",
+      "output": "钞"
+    },
+    {
+      "source": "measure",
+      "output": "佃"
+    },
+    {
+      "source": "meat",
+      "output": "奏"
+    },
+    {
+      "source": "mechanic",
+      "output": "诉"
+    },
+    {
+      "source": "medal",
+      "output": "吉"
+    },
+    {
+      "source": "media",
+      "output": "万"
+    },
+    {
+      "source": "melody",
+      "output": "骇"
+    },
+    {
+      "source": "melt",
+      "output": "唐"
+    },
+    {
+      "source": "member",
+      "output": "尺"
+    },
+    {
+      "source": "memory",
+      "output": "咋"
+    },
+    {
+      "source": "mention",
+      "output": "声"
+    },
+    {
+      "source": "menu",
+      "output": "垮"
+    },
+    {
+      "source": "mercy",
+      "output": "采"
+    },
+    {
+      "source": "merge",
+      "output": "独"
+    },
+    {
+      "source": "merit",
+      "output": "厅"
+    },
+    {
+      "source": "merry",
+      "output": "励"
+    },
+    {
+      "source": "mesh",
+      "output": "吗"
+    },
+    {
+      "source": "message",
+      "output": "净"
+    },
+    {
+      "source": "metal",
+      "output": "房"
+    },
+    {
+      "source": "method",
+      "output": "适"
+    },
+    {
+      "source": "middle",
+      "output": "津"
+    },
+    {
+      "source": "midnight",
+      "output": "戏"
+    },
+    {
+      "source": "milk",
+      "output": "账"
+    },
+    {
+      "source": "million",
+      "output": "火"
+    },
+    {
+      "source": "mimic",
+      "output": "贼"
+    },
+    {
+      "source": "mind",
+      "output": "主"
+    },
+    {
+      "source": "minimum",
+      "output": "仰"
+    },
+    {
+      "source": "minor",
+      "output": "介"
+    },
+    {
+      "source": "minute",
+      "output": "玷"
+    },
+    {
+      "source": "miracle",
+      "output": "各"
+    },
+    {
+      "source": "mirror",
+      "output": "皿"
+    },
+    {
+      "source": "misery",
+      "output": "吞"
+    },
+    {
+      "source": "miss",
+      "output": "耙"
+    },
+    {
+      "source": "mistake",
+      "output": "她"
+    },
+    {
+      "source": "mix",
+      "output": "甩"
+    },
+    {
+      "source": "mixed",
+      "output": "地"
+    },
+    {
+      "source": "mixture",
+      "output": "唆"
+    },
+    {
+      "source": "mobile",
+      "output": "矿"
+    },
+    {
+      "source": "model",
+      "output": "峻"
+    },
+    {
+      "source": "modify",
+      "output": "与"
+    },
+    {
+      "source": "mom",
+      "output": "施"
+    },
+    {
+      "source": "moment",
+      "output": "位"
+    },
+    {
+      "source": "monitor",
+      "output": "姚"
+    },
+    {
+      "source": "monkey",
+      "output": "体"
+    },
+    {
+      "source": "monster",
+      "output": "逛"
+    },
+    {
+      "source": "month",
+      "output": "贰"
+    },
+    {
+      "source": "moon",
+      "output": "吱"
+    },
+    {
+      "source": "moral",
+      "output": "妻"
+    },
+    {
+      "source": "more",
+      "output": "狸"
+    },
+    {
+      "source": "morning",
+      "output": "派"
+    },
+    {
+      "source": "mosquito",
+      "output": "桨"
+    },
+    {
+      "source": "mother",
+      "output": "架"
+    },
+    {
+      "source": "motion",
+      "output": "既"
+    },
+    {
+      "source": "motor",
+      "output": "禹"
+    },
+    {
+      "source": "mountain",
+      "output": "允"
+    },
+    {
+      "source": "mouse",
+      "output": "杏"
+    },
+    {
+      "source": "move",
+      "output": "尽"
+    },
+    {
+      "source": "movie",
+      "output": "冬"
+    },
+    {
+      "source": "much",
+      "output": "帜"
+    },
+    {
+      "source": "muffin",
+      "output": "捞"
+    },
+    {
+      "source": "mule",
+      "output": "刨"
+    },
+    {
+      "source": "multiply",
+      "output": "下"
+    },
+    {
+      "source": "muscle",
+      "output": "透"
+    },
+    {
+      "source": "museum",
+      "output": "吵"
+    },
+    {
+      "source": "mushroom",
+      "output": "兹"
+    },
+    {
+      "source": "music",
+      "output": "剔"
+    },
+    {
+      "source": "must",
+      "output": "绍"
+    },
+    {
+      "source": "mutual",
+      "output": "戌"
+    },
+    {
+      "source": "myself",
+      "output": "审"
+    },
+    {
+      "source": "mystery",
+      "output": "臭"
+    },
+    {
+      "source": "myth",
+      "output": "旱"
+    },
+    {
+      "source": "naive",
+      "output": "女"
+    },
+    {
+      "source": "name",
+      "output": "启"
+    },
+    {
+      "source": "napkin",
+      "output": "年"
+    },
+    {
+      "source": "narrow",
+      "output": "反"
+    },
+    {
+      "source": "nasty",
+      "output": "浇"
+    },
+    {
+      "source": "nation",
+      "output": "咧"
+    },
+    {
+      "source": "nature",
+      "output": "泪"
+    },
+    {
+      "source": "near",
+      "output": "灼"
+    },
+    {
+      "source": "neck",
+      "output": "俯"
+    },
+    {
+      "source": "need",
+      "output": "钱"
+    },
+    {
+      "source": "negative",
+      "output": "殷"
+    },
+    {
+      "source": "neglect",
+      "output": "土"
+    },
+    {
+      "source": "neither",
+      "output": "利"
+    },
+    {
+      "source": "nephew",
+      "output": "表"
+    },
+    {
+      "source": "nerve",
+      "output": "同"
+    },
+    {
+      "source": "nest",
+      "output": "版"
+    },
+    {
+      "source": "net",
+      "output": "浅"
+    },
+    {
+      "source": "network",
+      "output": "疹"
+    },
+    {
+      "source": "neutral",
+      "output": "室"
+    },
+    {
+      "source": "never",
+      "output": "次"
+    },
+    {
+      "source": "news",
+      "output": "止"
+    },
+    {
+      "source": "next",
+      "output": "耸"
+    },
+    {
+      "source": "nice",
+      "output": "玛"
+    },
+    {
+      "source": "night",
+      "output": "呻"
+    },
+    {
+      "source": "noble",
+      "output": "称"
+    },
+    {
+      "source": "noise",
+      "output": "哦"
+    },
+    {
+      "source": "nominee",
+      "output": "沥"
+    },
+    {
+      "source": "noodle",
+      "output": "起"
+    },
+    {
+      "source": "normal",
+      "output": "哗"
+    },
+    {
+      "source": "north",
+      "output": "狈"
+    },
+    {
+      "source": "nose",
+      "output": "变"
+    },
+    {
+      "source": "notable",
+      "output": "拉"
+    },
+    {
+      "source": "note",
+      "output": "统"
+    },
+    {
+      "source": "nothing",
+      "output": "肖"
+    },
+    {
+      "source": "notice",
+      "output": "指"
+    },
+    {
+      "source": "novel",
+      "output": "项"
+    },
+    {
+      "source": "now",
+      "output": "白"
+    },
+    {
+      "source": "nuclear",
+      "output": "沾"
+    },
+    {
+      "source": "number",
+      "output": "驼"
+    },
+    {
+      "source": "nurse",
+      "output": "剃"
+    },
+    {
+      "source": "nut",
+      "output": "鸳"
+    },
+    {
+      "source": "oak",
+      "output": "司"
+    },
+    {
+      "source": "obey",
+      "output": "桥"
+    },
+    {
+      "source": "object",
+      "output": "犯"
+    },
+    {
+      "source": "oblige",
+      "output": "拴"
+    },
+    {
+      "source": "obscure",
+      "output": "轮"
+    },
+    {
+      "source": "observe",
+      "output": "匕"
+    },
+    {
+      "source": "obtain",
+      "output": "计"
+    },
+    {
+      "source": "obvious",
+      "output": "妄"
+    },
+    {
+      "source": "occur",
+      "output": "亢"
+    },
+    {
+      "source": "ocean",
+      "output": "缺"
+    },
+    {
+      "source": "october",
+      "output": "荡"
+    },
+    {
+      "source": "odor",
+      "output": "拘"
+    },
+    {
+      "source": "off",
+      "output": "况"
+    },
+    {
+      "source": "offer",
+      "output": "径"
+    },
+    {
+      "source": "office",
+      "output": "心"
+    },
+    {
+      "source": "often",
+      "output": "耿"
+    },
+    {
+      "source": "oil",
+      "output": "写"
+    },
+    {
+      "source": "okay",
+      "output": "疲"
+    },
+    {
+      "source": "old",
+      "output": "正"
+    },
+    {
+      "source": "olive",
+      "output": "型"
+    },
+    {
+      "source": "olympic",
+      "output": "奔"
+    },
+    {
+      "source": "omit",
+      "output": "而"
+    },
+    {
+      "source": "once",
+      "output": "债"
+    },
+    {
+      "source": "one",
+      "output": "泻"
+    },
+    {
+      "source": "onion",
+      "output": "逢"
+    },
+    {
+      "source": "online",
+      "output": "鸣"
+    },
+    {
+      "source": "only",
+      "output": "妙"
+    },
+    {
+      "source": "open",
+      "output": "曲"
+    },
+    {
+      "source": "opera",
+      "output": "勋"
+    },
+    {
+      "source": "opinion",
+      "output": "芽"
+    },
+    {
+      "source": "oppose",
+      "output": "挡"
+    },
+    {
+      "source": "option",
+      "output": "笔"
+    },
+    {
+      "source": "orange",
+      "output": "疫"
+    },
+    {
+      "source": "orbit",
+      "output": "览"
+    },
+    {
+      "source": "orchard",
+      "output": "极"
+    },
+    {
+      "source": "order",
+      "output": "鸦"
+    },
+    {
+      "source": "ordinary",
+      "output": "份"
+    },
+    {
+      "source": "organ",
+      "output": "泊"
+    },
+    {
+      "source": "orient",
+      "output": "亭"
+    },
+    {
+      "source": "original",
+      "output": "砚"
+    },
+    {
+      "source": "orphan",
+      "output": "泼"
+    },
+    {
+      "source": "ostrich",
+      "output": "祠"
+    },
+    {
+      "source": "other",
+      "output": "轰"
+    },
+    {
+      "source": "outdoor",
+      "output": "孟"
+    },
+    {
+      "source": "outer",
+      "output": "宦"
+    },
+    {
+      "source": "output",
+      "output": "五"
+    },
+    {
+      "source": "outside",
+      "output": "捅"
+    },
+    {
+      "source": "oval",
+      "output": "肢"
+    },
+    {
+      "source": "oven",
+      "output": "安"
+    },
+    {
+      "source": "over",
+      "output": "祀"
+    },
+    {
+      "source": "own",
+      "output": "厉"
+    },
+    {
+      "source": "owner",
+      "output": "哎"
+    },
+    {
+      "source": "oxygen",
+      "output": "囚"
+    },
+    {
+      "source": "oyster",
+      "output": "洞"
+    },
+    {
+      "source": "ozone",
+      "output": "河"
+    },
+    {
+      "source": "pact",
+      "output": "夯"
+    },
+    {
+      "source": "paddle",
+      "output": "哭"
+    },
+    {
+      "source": "page",
+      "output": "估"
+    },
+    {
+      "source": "pair",
+      "output": "院"
+    },
+    {
+      "source": "palace",
+      "output": "是"
+    },
+    {
+      "source": "palm",
+      "output": "姐"
+    },
+    {
+      "source": "panda",
+      "output": "乎"
+    },
+    {
+      "source": "panel",
+      "output": "泄"
+    },
+    {
+      "source": "panic",
+      "output": "尘"
+    },
+    {
+      "source": "panther",
+      "output": "祈"
+    },
+    {
+      "source": "paper",
+      "output": "弧"
+    },
+    {
+      "source": "parade",
+      "output": "尤"
+    },
+    {
+      "source": "parent",
+      "output": "炫"
+    },
+    {
+      "source": "park",
+      "output": "冈"
+    },
+    {
+      "source": "parrot",
+      "output": "飞"
+    },
+    {
+      "source": "party",
+      "output": "侦"
+    },
+    {
+      "source": "pass",
+      "output": "唧"
+    },
+    {
+      "source": "patch",
+      "output": "肩"
+    },
+    {
+      "source": "path",
+      "output": "听"
+    },
+    {
+      "source": "patient",
+      "output": "打"
+    },
+    {
+      "source": "patrol",
+      "output": "卿"
+    },
+    {
+      "source": "pattern",
+      "output": "载"
+    },
+    {
+      "source": "pause",
+      "output": "卢"
+    },
+    {
+      "source": "pave",
+      "output": "拿"
+    },
+    {
+      "source": "payment",
+      "output": "看"
+    },
+    {
+      "source": "peace",
+      "output": "蚓"
+    },
+    {
+      "source": "peanut",
+      "output": "士"
+    },
+    {
+      "source": "pear",
+      "output": "池"
+    },
+    {
+      "source": "peasant",
+      "output": "事"
+    },
+    {
+      "source": "pelican",
+      "output": "衫"
+    },
+    {
+      "source": "pen",
+      "output": "畜"
+    },
+    {
+      "source": "penalty",
+      "output": "乞"
+    },
+    {
+      "source": "pencil",
+      "output": "耗"
+    },
+    {
+      "source": "people",
+      "output": "库"
+    },
+    {
+      "source": "pepper",
+      "output": "已"
+    },
+    {
+      "source": "perfect",
+      "output": "屈"
+    },
+    {
+      "source": "permit",
+      "output": "子"
+    },
+    {
+      "source": "person",
+      "output": "铃"
+    },
+    {
+      "source": "pet",
+      "output": "仪"
+    },
+    {
+      "source": "phone",
+      "output": "沃"
+    },
+    {
+      "source": "photo",
+      "output": "盈"
+    },
+    {
+      "source": "phrase",
+      "output": "青"
+    },
+    {
+      "source": "physical",
+      "output": "木"
+    },
+    {
+      "source": "piano",
+      "output": "拂"
+    },
+    {
+      "source": "picnic",
+      "output": "果"
+    },
+    {
+      "source": "picture",
+      "output": "尔"
+    },
+    {
+      "source": "piece",
+      "output": "决"
+    },
+    {
+      "source": "pig",
+      "output": "衬"
+    },
+    {
+      "source": "pigeon",
+      "output": "范"
+    },
+    {
+      "source": "pill",
+      "output": "管"
+    },
+    {
+      "source": "pilot",
+      "output": "狡"
+    },
+    {
+      "source": "pink",
+      "output": "乱"
+    },
+    {
+      "source": "pioneer",
+      "output": "条"
+    },
+    {
+      "source": "pipe",
+      "output": "玫"
+    },
+    {
+      "source": "pistol",
+      "output": "哼"
+    },
+    {
+      "source": "pitch",
+      "output": "业"
+    },
+    {
+      "source": "pizza",
+      "output": "使"
+    },
+    {
+      "source": "place",
+      "output": "恐"
+    },
+    {
+      "source": "planet",
+      "output": "躬"
+    },
+    {
+      "source": "plastic",
+      "output": "翁"
+    },
+    {
+      "source": "plate",
+      "output": "胁"
+    },
+    {
+      "source": "play",
+      "output": "内"
+    },
+    {
+      "source": "please",
+      "output": "买"
+    },
+    {
+      "source": "pledge",
+      "output": "局"
+    },
+    {
+      "source": "pluck",
+      "output": "坝"
+    },
+    {
+      "source": "plug",
+      "output": "和"
+    },
+    {
+      "source": "plunge",
+      "output": "挫"
+    },
+    {
+      "source": "poem",
+      "output": "资"
+    },
+    {
+      "source": "poet",
+      "output": "怨"
+    },
+    {
+      "source": "point",
+      "output": "来"
+    },
+    {
+      "source": "polar",
+      "output": "阴"
+    },
+    {
+      "source": "pole",
+      "output": "乐"
+    },
+    {
+      "source": "police",
+      "output": "钮"
+    },
+    {
+      "source": "pond",
+      "output": "肥"
+    },
+    {
+      "source": "pony",
+      "output": "巴"
+    },
+    {
+      "source": "pool",
+      "output": "茁"
+    },
+    {
+      "source": "popular",
+      "output": "眨"
+    },
+    {
+      "source": "portion",
+      "output": "处"
+    },
+    {
+      "source": "position",
+      "output": "列"
+    },
+    {
+      "source": "possible",
+      "output": "劣"
+    },
+    {
+      "source": "post",
+      "output": "扭"
+    },
+    {
+      "source": "potato",
+      "output": "张"
+    },
+    {
+      "source": "pottery",
+      "output": "忙"
+    },
+    {
+      "source": "poverty",
+      "output": "纵"
+    },
+    {
+      "source": "powder",
+      "output": "更"
+    },
+    {
+      "source": "power",
+      "output": "括"
+    },
+    {
+      "source": "practice",
+      "output": "外"
+    },
+    {
+      "source": "praise",
+      "output": "宪"
+    },
+    {
+      "source": "predict",
+      "output": "泣"
+    },
+    {
+      "source": "prefer",
+      "output": "日"
+    },
+    {
+      "source": "prepare",
+      "output": "许"
+    },
+    {
+      "source": "present",
+      "output": "拓"
+    },
+    {
+      "source": "pretty",
+      "output": "氛"
+    },
+    {
+      "source": "prevent",
+      "output": "觅"
+    },
+    {
+      "source": "price",
+      "output": "舀"
+    },
+    {
+      "source": "pride",
+      "output": "夏"
+    },
+    {
+      "source": "primary",
+      "output": "要"
+    },
+    {
+      "source": "print",
+      "output": "狠"
+    },
+    {
+      "source": "priority",
+      "output": "官"
+    },
+    {
+      "source": "prison",
+      "output": "享"
+    },
+    {
+      "source": "private",
+      "output": "佳"
+    },
+    {
+      "source": "prize",
+      "output": "炉"
+    },
+    {
+      "source": "problem",
+      "output": "钙"
+    },
+    {
+      "source": "process",
+      "output": "格"
+    },
+    {
+      "source": "produce",
+      "output": "抚"
+    },
+    {
+      "source": "profit",
+      "output": "丛"
+    },
+    {
+      "source": "program",
+      "output": "抖"
+    },
+    {
+      "source": "project",
+      "output": "怎"
+    },
+    {
+      "source": "promote",
+      "output": "两"
+    },
+    {
+      "source": "proof",
+      "output": "针"
+    },
+    {
+      "source": "property",
+      "output": "纷"
+    },
+    {
+      "source": "prosper",
+      "output": "步"
+    },
+    {
+      "source": "protect",
+      "output": "咱"
+    },
+    {
+      "source": "proud",
+      "output": "枚"
+    },
+    {
+      "source": "provide",
+      "output": "苗"
+    },
+    {
+      "source": "public",
+      "output": "拟"
+    },
+    {
+      "source": "pudding",
+      "output": "莺"
+    },
+    {
+      "source": "pull",
+      "output": "易"
+    },
+    {
+      "source": "pulp",
+      "output": "仁"
+    },
+    {
+      "source": "pulse",
+      "output": "板"
+    },
+    {
+      "source": "pumpkin",
+      "output": "挟"
+    },
+    {
+      "source": "punch",
+      "output": "盼"
+    },
+    {
+      "source": "pupil",
+      "output": "虐"
+    },
+    {
+      "source": "puppy",
+      "output": "拗"
+    },
+    {
+      "source": "purchase",
+      "output": "之"
+    },
+    {
+      "source": "purity",
+      "output": "凌"
+    },
+    {
+      "source": "purpose",
+      "output": "临"
+    },
+    {
+      "source": "purse",
+      "output": "叉"
+    },
+    {
+      "source": "push",
+      "output": "关"
+    },
+    {
+      "source": "put",
+      "output": "马"
+    },
+    {
+      "source": "puzzle",
+      "output": "大"
+    },
+    {
+      "source": "pyramid",
+      "output": "拯"
+    },
+    {
+      "source": "quality",
+      "output": "氓"
+    },
+    {
+      "source": "quantum",
+      "output": "恰"
+    },
+    {
+      "source": "quarter",
+      "output": "离"
+    },
+    {
+      "source": "question",
+      "output": "货"
+    },
+    {
+      "source": "quick",
+      "output": "刁"
+    },
+    {
+      "source": "quit",
+      "output": "峭"
+    },
+    {
+      "source": "quiz",
+      "output": "洽"
+    },
+    {
+      "source": "quote",
+      "output": "妹"
+    },
+    {
+      "source": "rabbit",
+      "output": "吻"
+    },
+    {
+      "source": "raccoon",
+      "output": "骨"
+    },
+    {
+      "source": "race",
+      "output": "备"
+    },
+    {
+      "source": "rack",
+      "output": "帮"
+    },
+    {
+      "source": "radar",
+      "output": "油"
+    },
+    {
+      "source": "radio",
+      "output": "郊"
+    },
+    {
+      "source": "rail",
+      "output": "函"
+    },
+    {
+      "source": "rain",
+      "output": "骆"
+    },
+    {
+      "source": "raise",
+      "output": "治"
+    },
+    {
+      "source": "rally",
+      "output": "有"
+    },
+    {
+      "source": "ramp",
+      "output": "孙"
+    },
+    {
+      "source": "ranch",
+      "output": "啊"
+    },
+    {
+      "source": "random",
+      "output": "还"
+    },
+    {
+      "source": "range",
+      "output": "凄"
+    },
+    {
+      "source": "rapid",
+      "output": "兰"
+    },
+    {
+      "source": "rare",
+      "output": "首"
+    },
+    {
+      "source": "rate",
+      "output": "呈"
+    },
+    {
+      "source": "rather",
+      "output": "肯"
+    },
+    {
+      "source": "raven",
+      "output": "怜"
+    },
+    {
+      "source": "raw",
+      "output": "贺"
+    },
+    {
+      "source": "razor",
+      "output": "沸"
+    },
+    {
+      "source": "ready",
+      "output": "赴"
+    },
+    {
+      "source": "real",
+      "output": "徒"
+    },
+    {
+      "source": "reason",
+      "output": "亥"
+    },
+    {
+      "source": "rebel",
+      "output": "加"
+    },
+    {
+      "source": "rebuild",
+      "output": "音"
+    },
+    {
+      "source": "recall",
+      "output": "绘"
+    },
+    {
+      "source": "receive",
+      "output": "秧"
+    },
+    {
+      "source": "recipe",
+      "output": "立"
+    },
+    {
+      "source": "record",
+      "output": "砍"
+    },
+    {
+      "source": "recycle",
+      "output": "危"
+    },
+    {
+      "source": "reduce",
+      "output": "冶"
+    },
+    {
+      "source": "reflect",
+      "output": "脆"
+    },
+    {
+      "source": "reform",
+      "output": "热"
+    },
+    {
+      "source": "refuse",
+      "output": "侈"
+    },
+    {
+      "source": "region",
+      "output": "苦"
+    },
+    {
+      "source": "regret",
+      "output": "衣"
+    },
+    {
+      "source": "regular",
+      "output": "伞"
+    },
+    {
+      "source": "reject",
+      "output": "夸"
+    },
+    {
+      "source": "relax",
+      "output": "形"
+    },
+    {
+      "source": "release",
+      "output": "投"
+    },
+    {
+      "source": "relief",
+      "output": "经"
+    },
+    {
+      "source": "rely",
+      "output": "岳"
+    },
+    {
+      "source": "remain",
+      "output": "赃"
+    },
+    {
+      "source": "remember",
+      "output": "坠"
+    },
+    {
+      "source": "remind",
+      "output": "尼"
+    },
+    {
+      "source": "remove",
+      "output": "刺"
+    },
+    {
+      "source": "render",
+      "output": "杖"
+    },
+    {
+      "source": "renew",
+      "output": "八"
+    },
+    {
+      "source": "rent",
+      "output": "汪"
+    },
+    {
+      "source": "reopen",
+      "output": "头"
+    },
+    {
+      "source": "repair",
+      "output": "夕"
+    },
+    {
+      "source": "repeat",
+      "output": "财"
+    },
+    {
+      "source": "replace",
+      "output": "耻"
+    },
+    {
+      "source": "report",
+      "output": "伦"
+    },
+    {
+      "source": "require",
+      "output": "建"
+    },
+    {
+      "source": "rescue",
+      "output": "西"
+    },
+    {
+      "source": "resemble",
+      "output": "哀"
+    },
+    {
+      "source": "resist",
+      "output": "七"
+    },
+    {
+      "source": "resource",
+      "output": "把"
+    },
+    {
+      "source": "response",
+      "output": "昔"
+    },
+    {
+      "source": "result",
+      "output": "男"
+    },
+    {
+      "source": "retire",
+      "output": "炊"
+    },
+    {
+      "source": "retreat",
+      "output": "共"
+    },
+    {
+      "source": "return",
+      "output": "杨"
+    },
+    {
+      "source": "reunion",
+      "output": "始"
+    },
+    {
+      "source": "reveal",
+      "output": "破"
+    },
+    {
+      "source": "review",
+      "output": "歧"
+    },
+    {
+      "source": "reward",
+      "output": "秤"
+    },
+    {
+      "source": "rhythm",
+      "output": "垦"
+    },
+    {
+      "source": "rib",
+      "output": "伶"
+    },
+    {
+      "source": "ribbon",
+      "output": "浆"
+    },
+    {
+      "source": "rice",
+      "output": "牵"
+    },
+    {
+      "source": "rich",
+      "output": "垛"
+    },
+    {
+      "source": "ride",
+      "output": "追"
+    },
+    {
+      "source": "ridge",
+      "output": "宏"
+    },
+    {
+      "source": "rifle",
+      "output": "秘"
+    },
+    {
+      "source": "right",
+      "output": "炬"
+    },
+    {
+      "source": "rigid",
+      "output": "吝"
+    },
+    {
+      "source": "ring",
+      "output": "分"
+    },
+    {
+      "source": "riot",
+      "output": "朽"
+    },
+    {
+      "source": "ripple",
+      "output": "府"
+    },
+    {
+      "source": "risk",
+      "output": "肪"
+    },
+    {
+      "source": "ritual",
+      "output": "坟"
+    },
+    {
+      "source": "rival",
+      "output": "权"
+    },
+    {
+      "source": "river",
+      "output": "怡"
+    },
+    {
+      "source": "road",
+      "output": "倔"
+    },
+    {
+      "source": "roast",
+      "output": "岔"
+    },
+    {
+      "source": "robot",
+      "output": "咨"
+    },
+    {
+      "source": "robust",
+      "output": "苑"
+    },
+    {
+      "source": "rocket",
+      "output": "珍"
+    },
+    {
+      "source": "romance",
+      "output": "习"
+    },
+    {
+      "source": "roof",
+      "output": "晓"
+    },
+    {
+      "source": "rookie",
+      "output": "徊"
+    },
+    {
+      "source": "room",
+      "output": "驾"
+    },
+    {
+      "source": "rose",
+      "output": "波"
+    },
+    {
+      "source": "rotate",
+      "output": "拌"
+    },
+    {
+      "source": "rough",
+      "output": "茫"
+    },
+    {
+      "source": "round",
+      "output": "株"
+    },
+    {
+      "source": "route",
+      "output": "羊"
+    },
+    {
+      "source": "royal",
+      "output": "须"
+    },
+    {
+      "source": "rubber",
+      "output": "句"
+    },
+    {
+      "source": "rude",
+      "output": "诲"
+    },
+    {
+      "source": "rug",
+      "output": "呢"
+    },
+    {
+      "source": "rule",
+      "output": "节"
+    },
+    {
+      "source": "run",
+      "output": "金"
+    },
+    {
+      "source": "runway",
+      "output": "付"
+    },
+    {
+      "source": "rural",
+      "output": "特"
+    },
+    {
+      "source": "sad",
+      "output": "巷"
+    },
+    {
+      "source": "saddle",
+      "output": "上"
+    },
+    {
+      "source": "sadness",
+      "output": "奴"
+    },
+    {
+      "source": "safe",
+      "output": "际"
+    },
+    {
+      "source": "sail",
+      "output": "部"
+    },
+    {
+      "source": "salad",
+      "output": "讽"
+    },
+    {
+      "source": "salmon",
+      "output": "甘"
+    },
+    {
+      "source": "salon",
+      "output": "肉"
+    },
+    {
+      "source": "salt",
+      "output": "贻"
+    },
+    {
+      "source": "salute",
+      "output": "陆"
+    },
+    {
+      "source": "same",
+      "output": "桌"
+    },
+    {
+      "source": "sample",
+      "output": "降"
+    },
+    {
+      "source": "sand",
+      "output": "威"
+    },
+    {
+      "source": "satisfy",
+      "output": "逐"
+    },
+    {
+      "source": "satoshi",
+      "output": "押"
+    },
+    {
+      "source": "sauce",
+      "output": "花"
+    },
+    {
+      "source": "sausage",
+      "output": "班"
+    },
+    {
+      "source": "save",
+      "output": "臣"
+    },
+    {
+      "source": "say",
+      "output": "选"
+    },
+    {
+      "source": "scale",
+      "output": "又"
+    },
+    {
+      "source": "scan",
+      "output": "沦"
+    },
+    {
+      "source": "scare",
+      "output": "砾"
+    },
+    {
+      "source": "scatter",
+      "output": "个"
+    },
+    {
+      "source": "scene",
+      "output": "俭"
+    },
+    {
+      "source": "scheme",
+      "output": "汰"
+    },
+    {
+      "source": "school",
+      "output": "亏"
+    },
+    {
+      "source": "science",
+      "output": "枫"
+    },
+    {
+      "source": "scissors",
+      "output": "盆"
+    },
+    {
+      "source": "scorpion",
+      "output": "活"
+    },
+    {
+      "source": "scout",
+      "output": "回"
+    },
+    {
+      "source": "scrap",
+      "output": "季"
+    },
+    {
+      "source": "screen",
+      "output": "顷"
+    },
+    {
+      "source": "script",
+      "output": "拭"
+    },
+    {
+      "source": "scrub",
+      "output": "协"
+    },
+    {
+      "source": "sea",
+      "output": "乓"
+    },
+    {
+      "source": "search",
+      "output": "妃"
+    },
+    {
+      "source": "season",
+      "output": "壳"
+    },
+    {
+      "source": "seat",
+      "output": "胞"
+    },
+    {
+      "source": "second",
+      "output": "努"
+    },
+    {
+      "source": "secret",
+      "output": "夜"
+    },
+    {
+      "source": "section",
+      "output": "胰"
+    },
+    {
+      "source": "security",
+      "output": "太"
+    },
+    {
+      "source": "seed",
+      "output": "狂"
+    },
+    {
+      "source": "seek",
+      "output": "迹"
+    },
+    {
+      "source": "segment",
+      "output": "纺"
+    },
+    {
+      "source": "select",
+      "output": "牡"
+    },
+    {
+      "source": "sell",
+      "output": "套"
+    },
+    {
+      "source": "seminar",
+      "output": "只"
+    },
+    {
+      "source": "senior",
+      "output": "坑"
+    },
+    {
+      "source": "sense",
+      "output": "矩"
+    },
+    {
+      "source": "sentence",
+      "output": "脑"
+    },
+    {
+      "source": "series",
+      "output": "弘"
+    },
+    {
+      "source": "service",
+      "output": "犹"
+    },
+    {
+      "source": "session",
+      "output": "姨"
+    },
+    {
+      "source": "settle",
+      "output": "冠"
+    },
+    {
+      "source": "setup",
+      "output": "丢"
+    },
+    {
+      "source": "seven",
+      "output": "响"
+    },
+    {
+      "source": "shadow",
+      "output": "禾"
+    },
+    {
+      "source": "shaft",
+      "output": "思"
+    },
+    {
+      "source": "shallow",
+      "output": "庙"
+    },
+    {
+      "source": "share",
+      "output": "轩"
+    },
+    {
+      "source": "shed",
+      "output": "拣"
+    },
+    {
+      "source": "shell",
+      "output": "炼"
+    },
+    {
+      "source": "sheriff",
+      "output": "栅"
+    },
+    {
+      "source": "shield",
+      "output": "文"
+    },
+    {
+      "source": "shift",
+      "output": "带"
+    },
+    {
+      "source": "shine",
+      "output": "昏"
+    },
+    {
+      "source": "ship",
+      "output": "迎"
+    },
+    {
+      "source": "shiver",
+      "output": "巡"
+    },
+    {
+      "source": "shock",
+      "output": "叛"
+    },
+    {
+      "source": "shoe",
+      "output": "不"
+    },
+    {
+      "source": "shoot",
+      "output": "畔"
+    },
+    {
+      "source": "shop",
+      "output": "咖"
+    },
+    {
+      "source": "short",
+      "output": "轻"
+    },
+    {
+      "source": "shoulder",
+      "output": "队"
+    },
+    {
+      "source": "shove",
+      "output": "迪"
+    },
+    {
+      "source": "shrimp",
+      "output": "妖"
+    },
+    {
+      "source": "shrug",
+      "output": "致"
+    },
+    {
+      "source": "shuffle",
+      "output": "贴"
+    },
+    {
+      "source": "shy",
+      "output": "扳"
+    },
+    {
+      "source": "sibling",
+      "output": "扮"
+    },
+    {
+      "source": "sick",
+      "output": "丙"
+    },
+    {
+      "source": "side",
+      "output": "史"
+    },
+    {
+      "source": "siege",
+      "output": "绒"
+    },
+    {
+      "source": "sight",
+      "output": "从"
+    },
+    {
+      "source": "sign",
+      "output": "效"
+    },
+    {
+      "source": "silent",
+      "output": "切"
+    },
+    {
+      "source": "silk",
+      "output": "宜"
+    },
+    {
+      "source": "silly",
+      "output": "居"
+    },
+    {
+      "source": "silver",
+      "output": "麦"
+    },
+    {
+      "source": "similar",
+      "output": "远"
+    },
+    {
+      "source": "simple",
+      "output": "逆"
+    },
+    {
+      "source": "since",
+      "output": "伟"
+    },
+    {
+      "source": "sing",
+      "output": "荧"
+    },
+    {
+      "source": "siren",
+      "output": "哄"
+    },
+    {
+      "source": "sister",
+      "output": "显"
+    },
+    {
+      "source": "situate",
+      "output": "夫"
+    },
+    {
+      "source": "six",
+      "output": "查"
+    },
+    {
+      "source": "size",
+      "output": "侵"
+    },
+    {
+      "source": "skate",
+      "output": "浑"
+    },
+    {
+      "source": "sketch",
+      "output": "逃"
+    },
+    {
+      "source": "ski",
+      "output": "兔"
+    },
+    {
+      "source": "skill",
+      "output": "蚂"
+    },
+    {
+      "source": "skin",
+      "output": "昼"
+    },
+    {
+      "source": "skirt",
+      "output": "功"
+    },
+    {
+      "source": "skull",
+      "output": "后"
+    },
+    {
+      "source": "slab",
+      "output": "朱"
+    },
+    {
+      "source": "slam",
+      "output": "闹"
+    },
+    {
+      "source": "sleep",
+      "output": "划"
+    },
+    {
+      "source": "slender",
+      "output": "办"
+    },
+    {
+      "source": "slice",
+      "output": "网"
+    },
+    {
+      "source": "slide",
+      "output": "仿"
+    },
+    {
+      "source": "slight",
+      "output": "抢"
+    },
+    {
+      "source": "slim",
+      "output": "拔"
+    },
+    {
+      "source": "slogan",
+      "output": "气"
+    },
+    {
+      "source": "slot",
+      "output": "孔"
+    },
+    {
+      "source": "slow",
+      "output": "瓦"
+    },
+    {
+      "source": "slush",
+      "output": "社"
+    },
+    {
+      "source": "small",
+      "output": "记"
+    },
+    {
+      "source": "smart",
+      "output": "馁"
+    },
+    {
+      "source": "smile",
+      "output": "红"
+    },
+    {
+      "source": "smoke",
+      "output": "恨"
+    },
+    {
+      "source": "smooth",
+      "output": "坷"
+    },
+    {
+      "source": "snack",
+      "output": "泛"
+    },
+    {
+      "source": "snake",
+      "output": "松"
+    },
+    {
+      "source": "snap",
+      "output": "盲"
+    },
+    {
+      "source": "sniff",
+      "output": "贬"
+    },
+    {
+      "source": "snow",
+      "output": "凭"
+    },
+    {
+      "source": "soap",
+      "output": "纬"
+    },
+    {
+      "source": "soccer",
+      "output": "狭"
+    },
+    {
+      "source": "social",
+      "output": "邓"
+    },
+    {
+      "source": "sock",
+      "output": "拒"
+    },
+    {
+      "source": "soda",
+      "output": "阵"
+    },
+    {
+      "source": "soft",
+      "output": "夺"
+    },
+    {
+      "source": "solar",
+      "output": "匿"
+    },
+    {
+      "source": "soldier",
+      "output": "拨"
+    },
+    {
+      "source": "solid",
+      "output": "乒"
+    },
+    {
+      "source": "solution",
+      "output": "食"
+    },
+    {
+      "source": "solve",
+      "output": "袄"
+    },
+    {
+      "source": "someone",
+      "output": "顽"
+    },
+    {
+      "source": "song",
+      "output": "尿"
+    },
+    {
+      "source": "soon",
+      "output": "卤"
+    },
+    {
+      "source": "sorry",
+      "output": "毒"
+    },
+    {
+      "source": "sort",
+      "output": "笋"
+    },
+    {
+      "source": "soul",
+      "output": "丑"
+    },
+    {
+      "source": "sound",
+      "output": "哪"
+    },
+    {
+      "source": "soup",
+      "output": "者"
+    },
+    {
+      "source": "source",
+      "output": "狞"
+    },
+    {
+      "source": "south",
+      "output": "美"
+    },
+    {
+      "source": "space",
+      "output": "栋"
+    },
+    {
+      "source": "spare",
+      "output": "逊"
+    },
+    {
+      "source": "spatial",
+      "output": "拖"
+    },
+    {
+      "source": "spawn",
+      "output": "荒"
+    },
+    {
+      "source": "speak",
+      "output": "生"
+    },
+    {
+      "source": "special",
+      "output": "柔"
+    },
+    {
+      "source": "speed",
+      "output": "逞"
+    },
+    {
+      "source": "spell",
+      "output": "孩"
+    },
+    {
+      "source": "spend",
+      "output": "劫"
+    },
+    {
+      "source": "sphere",
+      "output": "传"
+    },
+    {
+      "source": "spice",
+      "output": "终"
+    },
+    {
+      "source": "spider",
+      "output": "毕"
+    },
+    {
+      "source": "spike",
+      "output": "米"
+    },
+    {
+      "source": "spin",
+      "output": "兄"
+    },
+    {
+      "source": "spirit",
+      "output": "荷"
+    },
+    {
+      "source": "split",
+      "output": "扯"
+    },
+    {
+      "source": "spoil",
+      "output": "党"
+    },
+    {
+      "source": "sponsor",
+      "output": "股"
+    },
+    {
+      "source": "spoon",
+      "output": "脏"
+    },
+    {
+      "source": "sport",
+      "output": "纳"
+    },
+    {
+      "source": "spot",
+      "output": "问"
+    },
+    {
+      "source": "spray",
+      "output": "怔"
+    },
+    {
+      "source": "spread",
+      "output": "半"
+    },
+    {
+      "source": "spring",
+      "output": "沙"
+    },
+    {
+      "source": "spy",
+      "output": "颁"
+    },
+    {
+      "source": "square",
+      "output": "肤"
+    },
+    {
+      "source": "squeeze",
+      "output": "旬"
+    },
+    {
+      "source": "squirrel",
+      "output": "郑"
+    },
+    {
+      "source": "stable",
+      "output": "讲"
+    },
+    {
+      "source": "stadium",
+      "output": "俺"
+    },
+    {
+      "source": "staff",
+      "output": "补"
+    },
+    {
+      "source": "stage",
+      "output": "明"
+    },
+    {
+      "source": "stairs",
+      "output": "伤"
+    },
+    {
+      "source": "stamp",
+      "output": "虾"
+    },
+    {
+      "source": "stand",
+      "output": "巧"
+    },
+    {
+      "source": "start",
+      "output": "吮"
+    },
+    {
+      "source": "state",
+      "output": "讼"
+    },
+    {
+      "source": "stay",
+      "output": "杠"
+    },
+    {
+      "source": "steak",
+      "output": "挂"
+    },
+    {
+      "source": "steel",
+      "output": "朴"
+    },
+    {
+      "source": "stem",
+      "output": "埂"
+    },
+    {
+      "source": "step",
+      "output": "旧"
+    },
+    {
+      "source": "stereo",
+      "output": "屉"
+    },
+    {
+      "source": "stick",
+      "output": "军"
+    },
+    {
+      "source": "still",
+      "output": "坪"
+    },
+    {
+      "source": "sting",
+      "output": "玻"
+    },
+    {
+      "source": "stock",
+      "output": "虎"
+    },
+    {
+      "source": "stomach",
+      "output": "栖"
+    },
+    {
+      "source": "stone",
+      "output": "纫"
+    },
+    {
+      "source": "stool",
+      "output": "兆"
+    },
+    {
+      "source": "story",
+      "output": "元"
+    },
+    {
+      "source": "stove",
+      "output": "呆"
+    },
+    {
+      "source": "strategy",
+      "output": "卸"
+    },
+    {
+      "source": "street",
+      "output": "垂"
+    },
+    {
+      "source": "strike",
+      "output": "陌"
+    },
+    {
+      "source": "strong",
+      "output": "欠"
+    },
+    {
+      "source": "struggle",
+      "output": "行"
+    },
+    {
+      "source": "student",
+      "output": "伐"
+    },
+    {
+      "source": "stuff",
+      "output": "了"
+    },
+    {
+      "source": "stumble",
+      "output": "巫"
+    },
+    {
+      "source": "style",
+      "output": "度"
+    },
+    {
+      "source": "subject",
+      "output": "质"
+    },
+    {
+      "source": "submit",
+      "output": "饺"
+    },
+    {
+      "source": "subway",
+      "output": "挽"
+    },
+    {
+      "source": "success",
+      "output": "纽"
+    },
+    {
+      "source": "such",
+      "output": "他"
+    },
+    {
+      "source": "sudden",
+      "output": "顾"
+    },
+    {
+      "source": "suffer",
+      "output": "彻"
+    },
+    {
+      "source": "sugar",
+      "output": "忌"
+    },
+    {
+      "source": "suggest",
+      "output": "二"
+    },
+    {
+      "source": "suit",
+      "output": "饿"
+    },
+    {
+      "source": "summer",
+      "output": "侄"
+    },
+    {
+      "source": "sun",
+      "output": "逗"
+    },
+    {
+      "source": "sunny",
+      "output": "呐"
+    },
+    {
+      "source": "sunset",
+      "output": "杆"
+    },
+    {
+      "source": "super",
+      "output": "助"
+    },
+    {
+      "source": "supply",
+      "output": "徐"
+    },
+    {
+      "source": "supreme",
+      "output": "久"
+    },
+    {
+      "source": "sure",
+      "output": "炎"
+    },
+    {
+      "source": "surface",
+      "output": "叶"
+    },
+    {
+      "source": "surge",
+      "output": "脓"
+    },
+    {
+      "source": "surprise",
+      "output": "屋"
+    },
+    {
+      "source": "surround",
+      "output": "帚"
+    },
+    {
+      "source": "survey",
+      "output": "伏"
+    },
+    {
+      "source": "suspect",
+      "output": "聂"
+    },
+    {
+      "source": "sustain",
+      "output": "闲"
+    },
+    {
+      "source": "swallow",
+      "output": "画"
+    },
+    {
+      "source": "swamp",
+      "output": "桦"
+    },
+    {
+      "source": "swap",
+      "output": "卑"
+    },
+    {
+      "source": "swarm",
+      "output": "寻"
+    },
+    {
+      "source": "swear",
+      "output": "洼"
+    },
+    {
+      "source": "sweet",
+      "output": "乘"
+    },
+    {
+      "source": "swift",
+      "output": "林"
+    },
+    {
+      "source": "swim",
+      "output": "迭"
+    },
+    {
+      "source": "swing",
+      "output": "酌"
+    },
+    {
+      "source": "switch",
+      "output": "神"
+    },
+    {
+      "source": "sword",
+      "output": "汞"
+    },
+    {
+      "source": "symbol",
+      "output": "灸"
+    },
+    {
+      "source": "symptom",
+      "output": "迂"
+    },
+    {
+      "source": "syrup",
+      "output": "报"
+    },
+    {
+      "source": "system",
+      "output": "苹"
+    },
+    {
+      "source": "table",
+      "output": "末"
+    },
+    {
+      "source": "tackle",
+      "output": "驳"
+    },
+    {
+      "source": "tag",
+      "output": "罢"
+    },
+    {
+      "source": "tail",
+      "output": "转"
+    },
+    {
+      "source": "talent",
+      "output": "朋"
+    },
+    {
+      "source": "talk",
+      "output": "占"
+    },
+    {
+      "source": "tank",
+      "output": "疟"
+    },
+    {
+      "source": "tape",
+      "output": "庞"
+    },
+    {
+      "source": "target",
+      "output": "匆"
+    },
+    {
+      "source": "task",
+      "output": "倡"
+    },
+    {
+      "source": "taste",
+      "output": "呛"
+    },
+    {
+      "source": "tattoo",
+      "output": "住"
+    },
+    {
+      "source": "taxi",
+      "output": "岗"
+    },
+    {
+      "source": "teach",
+      "output": "捂"
+    },
+    {
+      "source": "team",
+      "output": "钢"
+    },
+    {
+      "source": "tell",
+      "output": "豺"
+    },
+    {
+      "source": "ten",
+      "output": "灭"
+    },
+    {
+      "source": "tenant",
+      "output": "令"
+    },
+    {
+      "source": "tennis",
+      "output": "吩"
+    },
+    {
+      "source": "tent",
+      "output": "春"
+    },
+    {
+      "source": "term",
+      "output": "洛"
+    },
+    {
+      "source": "test",
+      "output": "卜"
+    },
+    {
+      "source": "text",
+      "output": "妈"
+    },
+    {
+      "source": "thank",
+      "output": "罕"
+    },
+    {
+      "source": "that",
+      "output": "纲"
+    },
+    {
+      "source": "theme",
+      "output": "脊"
+    },
+    {
+      "source": "then",
+      "output": "其"
+    },
+    {
+      "source": "theory",
+      "output": "页"
+    },
+    {
+      "source": "there",
+      "output": "叨"
+    },
+    {
+      "source": "they",
+      "output": "华"
+    },
+    {
+      "source": "thing",
+      "output": "恩"
+    },
+    {
+      "source": "this",
+      "output": "底"
+    },
+    {
+      "source": "thought",
+      "output": "才"
+    },
+    {
+      "source": "three",
+      "output": "诈"
+    },
+    {
+      "source": "thrive",
+      "output": "泥"
+    },
+    {
+      "source": "throw",
+      "output": "衰"
+    },
+    {
+      "source": "thumb",
+      "output": "吼"
+    },
+    {
+      "source": "thunder",
+      "output": "契"
+    },
+    {
+      "source": "ticket",
+      "output": "础"
+    },
+    {
+      "source": "tide",
+      "output": "剂"
+    },
+    {
+      "source": "tiger",
+      "output": "击"
+    },
+    {
+      "source": "tilt",
+      "output": "核"
+    },
+    {
+      "source": "timber",
+      "output": "钓"
+    },
+    {
+      "source": "time",
+      "output": "凸"
+    },
+    {
+      "source": "tiny",
+      "output": "虑"
+    },
+    {
+      "source": "tip",
+      "output": "谷"
+    },
+    {
+      "source": "tired",
+      "output": "村"
+    },
+    {
+      "source": "tissue",
+      "output": "户"
+    },
+    {
+      "source": "title",
+      "output": "丰"
+    },
+    {
+      "source": "toast",
+      "output": "捉"
+    },
+    {
+      "source": "tobacco",
+      "output": "驰"
+    },
+    {
+      "source": "today",
+      "output": "忱"
+    },
+    {
+      "source": "toddler",
+      "output": "矣"
+    },
+    {
+      "source": "toe",
+      "output": "冰"
+    },
+    {
+      "source": "together",
+      "output": "闰"
+    },
+    {
+      "source": "toilet",
+      "output": "妆"
+    },
+    {
+      "source": "token",
+      "output": "无"
+    },
+    {
+      "source": "tomato",
+      "output": "古"
+    },
+    {
+      "source": "tomorrow",
+      "output": "仔"
+    },
+    {
+      "source": "tone",
+      "output": "征"
+    },
+    {
+      "source": "tongue",
+      "output": "咏"
+    },
+    {
+      "source": "tonight",
+      "output": "叮"
+    },
+    {
+      "source": "tool",
+      "output": "疼"
+    },
+    {
+      "source": "tooth",
+      "output": "苔"
+    },
+    {
+      "source": "top",
+      "output": "洲"
+    },
+    {
+      "source": "topic",
+      "output": "叭"
+    },
+    {
+      "source": "topple",
+      "output": "革"
+    },
+    {
+      "source": "torch",
+      "output": "俩"
+    },
+    {
+      "source": "tornado",
+      "output": "档"
+    },
+    {
+      "source": "tortoise",
+      "output": "母"
+    },
+    {
+      "source": "toss",
+      "output": "矢"
+    },
+    {
+      "source": "total",
+      "output": "吁"
+    },
+    {
+      "source": "tourist",
+      "output": "汽"
+    },
+    {
+      "source": "toward",
+      "output": "仗"
+    },
+    {
+      "source": "tower",
+      "output": "甲"
+    },
+    {
+      "source": "town",
+      "output": "测"
+    },
+    {
+      "source": "toy",
+      "output": "持"
+    },
+    {
+      "source": "track",
+      "output": "勿"
+    },
+    {
+      "source": "trade",
+      "output": "卖"
+    },
+    {
+      "source": "traffic",
+      "output": "知"
+    },
+    {
+      "source": "tragic",
+      "output": "吾"
+    },
+    {
+      "source": "train",
+      "output": "蚁"
+    },
+    {
+      "source": "transfer",
+      "output": "亦"
+    },
+    {
+      "source": "trap",
+      "output": "样"
+    },
+    {
+      "source": "trash",
+      "output": "舱"
+    },
+    {
+      "source": "travel",
+      "output": "泉"
+    },
+    {
+      "source": "tray",
+      "output": "凤"
+    },
+    {
+      "source": "treat",
+      "output": "乔"
+    },
+    {
+      "source": "tree",
+      "output": "呼"
+    },
+    {
+      "source": "trend",
+      "output": "灾"
+    },
+    {
+      "source": "trial",
+      "output": "究"
+    },
+    {
+      "source": "tribe",
+      "output": "它"
+    },
+    {
+      "source": "trick",
+      "output": "怠"
+    },
+    {
+      "source": "trigger",
+      "output": "荐"
+    },
+    {
+      "source": "trim",
+      "output": "芙"
+    },
+    {
+      "source": "trip",
+      "output": "延"
+    },
+    {
+      "source": "trophy",
+      "output": "侣"
+    },
+    {
+      "source": "trouble",
+      "output": "饼"
+    },
+    {
+      "source": "truck",
+      "output": "纱"
+    },
+    {
+      "source": "true",
+      "output": "残"
+    },
+    {
+      "source": "truly",
+      "output": "珠"
+    },
+    {
+      "source": "trumpet",
+      "output": "秩"
+    },
+    {
+      "source": "trust",
+      "output": "急"
+    },
+    {
+      "source": "truth",
+      "output": "纤"
+    },
+    {
+      "source": "try",
+      "output": "香"
+    },
+    {
+      "source": "tube",
+      "output": "乏"
+    },
+    {
+      "source": "tuition",
+      "output": "卉"
+    },
+    {
+      "source": "tumble",
+      "output": "映"
+    },
+    {
+      "source": "tuna",
+      "output": "奉"
+    },
+    {
+      "source": "tunnel",
+      "output": "寸"
+    },
+    {
+      "source": "turkey",
+      "output": "盏"
+    },
+    {
+      "source": "turn",
+      "output": "迢"
+    },
+    {
+      "source": "turtle",
+      "output": "当"
+    },
+    {
+      "source": "twelve",
+      "output": "注"
+    },
+    {
+      "source": "twenty",
+      "output": "拍"
+    },
+    {
+      "source": "twice",
+      "output": "仓"
+    },
+    {
+      "source": "twin",
+      "output": "拦"
+    },
+    {
+      "source": "twist",
+      "output": "返"
+    },
+    {
+      "source": "two",
+      "output": "芝"
+    },
+    {
+      "source": "type",
+      "output": "倦"
+    },
+    {
+      "source": "typical",
+      "output": "岸"
+    },
+    {
+      "source": "ugly",
+      "output": "炸"
+    },
+    {
+      "source": "umbrella",
+      "output": "庚"
+    },
+    {
+      "source": "unable",
+      "output": "找"
+    },
+    {
+      "source": "unaware",
+      "output": "拾"
+    },
+    {
+      "source": "uncle",
+      "output": "典"
+    },
+    {
+      "source": "uncover",
+      "output": "砌"
+    },
+    {
+      "source": "under",
+      "output": "旁"
+    },
+    {
+      "source": "undo",
+      "output": "议"
+    },
+    {
+      "source": "unfair",
+      "output": "券"
+    },
+    {
+      "source": "unfold",
+      "output": "汁"
+    },
+    {
+      "source": "unhappy",
+      "output": "届"
+    },
+    {
+      "source": "uniform",
+      "output": "吭"
+    },
+    {
+      "source": "unique",
+      "output": "便"
+    },
+    {
+      "source": "unit",
+      "output": "父"
+    },
+    {
+      "source": "universe",
+      "output": "劲"
+    },
+    {
+      "source": "unknown",
+      "output": "竖"
+    },
+    {
+      "source": "unlock",
+      "output": "冲"
+    },
+    {
+      "source": "until",
+      "output": "收"
+    },
+    {
+      "source": "unusual",
+      "output": "恬"
+    },
+    {
+      "source": "unveil",
+      "output": "瓷"
+    },
+    {
+      "source": "update",
+      "output": "哲"
+    },
+    {
+      "source": "upgrade",
+      "output": "眠"
+    },
+    {
+      "source": "uphold",
+      "output": "屁"
+    },
+    {
+      "source": "upon",
+      "output": "茂"
+    },
+    {
+      "source": "upper",
+      "output": "早"
+    },
+    {
+      "source": "upset",
+      "output": "饵"
+    },
+    {
+      "source": "urban",
+      "output": "敌"
+    },
+    {
+      "source": "urge",
+      "output": "紊"
+    },
+    {
+      "source": "usage",
+      "output": "旺"
+    },
+    {
+      "source": "use",
+      "output": "挑"
+    },
+    {
+      "source": "used",
+      "output": "芭"
+    },
+    {
+      "source": "useful",
+      "output": "凯"
+    },
+    {
+      "source": "useless",
+      "output": "乃"
+    },
+    {
+      "source": "usual",
+      "output": "讥"
+    },
+    {
+      "source": "utility",
+      "output": "艺"
+    },
+    {
+      "source": "vacant",
+      "output": "捣"
+    },
+    {
+      "source": "vacuum",
+      "output": "剖"
+    },
+    {
+      "source": "vague",
+      "output": "驱"
+    },
+    {
+      "source": "valid",
+      "output": "艰"
+    },
+    {
+      "source": "valley",
+      "output": "扫"
+    },
+    {
+      "source": "valve",
+      "output": "垫"
+    },
+    {
+      "source": "van",
+      "output": "承"
+    },
+    {
+      "source": "vanish",
+      "output": "莉"
+    },
+    {
+      "source": "vapor",
+      "output": "屿"
+    },
+    {
+      "source": "various",
+      "output": "丝"
+    },
+    {
+      "source": "vast",
+      "output": "药"
+    },
+    {
+      "source": "vault",
+      "output": "砸"
+    },
+    {
+      "source": "vehicle",
+      "output": "沿"
+    },
+    {
+      "source": "velvet",
+      "output": "或"
+    },
+    {
+      "source": "vendor",
+      "output": "云"
+    },
+    {
+      "source": "venture",
+      "output": "历"
+    },
+    {
+      "source": "venue",
+      "output": "枣"
+    },
+    {
+      "source": "verb",
+      "output": "姆"
+    },
+    {
+      "source": "verify",
+      "output": "农"
+    },
+    {
+      "source": "version",
+      "output": "莹"
+    },
+    {
+      "source": "very",
+      "output": "茎"
+    },
+    {
+      "source": "vessel",
+      "output": "苏"
+    },
+    {
+      "source": "veteran",
+      "output": "蚀"
+    },
+    {
+      "source": "viable",
+      "output": "重"
+    },
+    {
+      "source": "vibrant",
+      "output": "顺"
+    },
+    {
+      "source": "vicious",
+      "output": "卵"
+    },
+    {
+      "source": "victory",
+      "output": "肋"
+    },
+    {
+      "source": "video",
+      "output": "茄"
+    },
+    {
+      "source": "view",
+      "output": "忆"
+    },
+    {
+      "source": "village",
+      "output": "企"
+    },
+    {
+      "source": "vintage",
+      "output": "戈"
+    },
+    {
+      "source": "violin",
+      "output": "奶"
+    },
+    {
+      "source": "virtual",
+      "output": "狗"
+    },
+    {
+      "source": "virus",
+      "output": "紧"
+    },
+    {
+      "source": "visa",
+      "output": "那"
+    },
+    {
+      "source": "visit",
+      "output": "育"
+    },
+    {
+      "source": "visual",
+      "output": "蚌"
+    },
+    {
+      "source": "vital",
+      "output": "亲"
+    },
+    {
+      "source": "vivid",
+      "output": "月"
+    },
+    {
+      "source": "vocal",
+      "output": "闺"
+    },
+    {
+      "source": "voice",
+      "output": "姿"
+    },
+    {
+      "source": "void",
+      "output": "饱"
+    },
+    {
+      "source": "volcano",
+      "output": "歪"
+    },
+    {
+      "source": "volume",
+      "output": "沧"
+    },
+    {
+      "source": "vote",
+      "output": "却"
+    },
+    {
+      "source": "voyage",
+      "output": "俏"
+    },
+    {
+      "source": "wage",
+      "output": "冒"
+    },
+    {
+      "source": "wagon",
+      "output": "拧"
+    },
+    {
+      "source": "wait",
+      "output": "轿"
+    },
+    {
+      "source": "walk",
+      "output": "匪"
+    },
+    {
+      "source": "wall",
+      "output": "姜"
+    },
+    {
+      "source": "walnut",
+      "output": "丈"
+    },
+    {
+      "source": "want",
+      "output": "杯"
+    },
+    {
+      "source": "warfare",
+      "output": "秀"
+    },
+    {
+      "source": "warm",
+      "output": "儿"
+    },
+    {
+      "source": "warrior",
+      "output": "歹"
+    },
+    {
+      "source": "wash",
+      "output": "本"
+    },
+    {
+      "source": "wasp",
+      "output": "灯"
+    },
+    {
+      "source": "waste",
+      "output": "肘"
+    },
+    {
+      "source": "water",
+      "output": "阻"
+    },
+    {
+      "source": "wave",
+      "output": "庄"
+    },
+    {
+      "source": "way",
+      "output": "唉"
+    },
+    {
+      "source": "wealth",
+      "output": "千"
+    },
+    {
+      "source": "weapon",
+      "output": "人"
+    },
+    {
+      "source": "wear",
+      "output": "央"
+    },
+    {
+      "source": "weasel",
+      "output": "肴"
+    },
+    {
+      "source": "weather",
+      "output": "坐"
+    },
+    {
+      "source": "web",
+      "output": "待"
+    },
+    {
+      "source": "wedding",
+      "output": "全"
+    },
+    {
+      "source": "weekend",
+      "output": "扑"
+    },
+    {
+      "source": "weird",
+      "output": "妓"
+    },
+    {
+      "source": "welcome",
+      "output": "陡"
+    },
+    {
+      "source": "west",
+      "output": "桩"
+    },
+    {
+      "source": "wet",
+      "output": "叙"
+    },
+    {
+      "source": "whale",
+      "output": "恼"
+    },
+    {
+      "source": "what",
+      "output": "衷"
+    },
+    {
+      "source": "wheat",
+      "output": "每"
+    },
+    {
+      "source": "wheel",
+      "output": "众"
+    },
+    {
+      "source": "when",
+      "output": "柒"
+    },
+    {
+      "source": "where",
+      "output": "邦"
+    },
+    {
+      "source": "whip",
+      "output": "鬼"
+    },
+    {
+      "source": "whisper",
+      "output": "态"
+    },
+    {
+      "source": "wide",
+      "output": "胧"
+    },
+    {
+      "source": "width",
+      "output": "宁"
+    },
+    {
+      "source": "wife",
+      "output": "块"
+    },
+    {
+      "source": "wild",
+      "output": "界"
+    },
+    {
+      "source": "will",
+      "output": "吧"
+    },
+    {
+      "source": "win",
+      "output": "书"
+    },
+    {
+      "source": "window",
+      "output": "氨"
+    },
+    {
+      "source": "wine",
+      "output": "厕"
+    },
+    {
+      "source": "wing",
+      "output": "歼"
+    },
+    {
+      "source": "wink",
+      "output": "促"
+    },
+    {
+      "source": "winner",
+      "output": "斩"
+    },
+    {
+      "source": "winter",
+      "output": "丘"
+    },
+    {
+      "source": "wire",
+      "output": "茅"
+    },
+    {
+      "source": "wisdom",
+      "output": "右"
+    },
+    {
+      "source": "wise",
+      "output": "迈"
+    },
+    {
+      "source": "wish",
+      "output": "庭"
+    },
+    {
+      "source": "witness",
+      "output": "昌"
+    },
+    {
+      "source": "wolf",
+      "output": "茸"
+    },
+    {
+      "source": "woman",
+      "output": "扬"
+    },
+    {
+      "source": "wonder",
+      "output": "友"
+    },
+    {
+      "source": "wood",
+      "output": "述"
+    },
+    {
+      "source": "wool",
+      "output": "荤"
+    },
+    {
+      "source": "word",
+      "output": "杭"
+    },
+    {
+      "source": "work",
+      "output": "冗"
+    },
+    {
+      "source": "world",
+      "output": "罚"
+    },
+    {
+      "source": "worry",
+      "output": "误"
+    },
+    {
+      "source": "worth",
+      "output": "差"
+    },
+    {
+      "source": "wrap",
+      "output": "双"
+    },
+    {
+      "source": "wreck",
+      "output": "规"
+    },
+    {
+      "source": "wrestle",
+      "output": "访"
+    },
+    {
+      "source": "wrist",
+      "output": "皱"
+    },
+    {
+      "source": "write",
+      "output": "玄"
+    },
+    {
+      "source": "wrong",
+      "output": "你"
+    },
+    {
+      "source": "yard",
+      "output": "姊"
+    },
+    {
+      "source": "year",
+      "output": "申"
+    },
+    {
+      "source": "yellow",
+      "output": "艳"
+    },
+    {
+      "source": "you",
+      "output": "氏"
+    },
+    {
+      "source": "young",
+      "output": "埋"
+    },
+    {
+      "source": "youth",
+      "output": "健"
+    },
+    {
+      "source": "zebra",
+      "output": "级"
+    },
+    {
+      "source": "zero",
+      "output": "削"
+    },
+    {
+      "source": "zone",
+      "output": "怀"
+    },
+    {
+      "source": "zoo",
+      "output": "扶"
+    }
+  ],
+  "custom_reservations": [],
+  "table_sha256": "d5c0c7017342ec26d49c4b0fd00538bc66a8b0299f5947de5344924953426881"
+}

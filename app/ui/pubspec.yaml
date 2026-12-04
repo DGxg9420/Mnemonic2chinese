@@ -1,0 +1,25 @@
+name: mnemonic2chinese
+description: Offline strict-bijection BIP39-English -> 2048 Chinese mnemonic mapper. No network.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ffi: ^2.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  # no network; no telemetry; offline assets only
+  assets:
+    - assets/wordlist.txt
+    - assets/charset.txt
+
+# NOTE: Phase 3 scaffold. Build requires Flutter SDK + per-platform toolchains (not available on this host).
+# Rust security core via FFI (app/ffi -> mapping-core); no security logic in Dart; no per-platform reimplementation.
